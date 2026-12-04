@@ -525,6 +525,16 @@
       "type": "theater",
       "description": "Führendes Kinder- und Jugendtheater in Straßburg mit visuellem Figuren-, Objekt- und Bewegungstheater, das sich ideal für bilinguale oder deutschsprachige Kinder ab 4 Jahren eignet.",
       "enabled": true
+    },
+    {
+      "id": "nazka-karlsruhe",
+      "name": "Naturschutzzentrum Karlsruhe-Rappenwört",
+      "region": "Karlsruhe",
+      "country": "DE",
+      "url": "https://www.nazka.de",
+      "type": "nature_center",
+      "description": "Das Naturschutzzentrum in den Rheinauen veranstaltet regelmäßig naturpädagogische Führungen, Bastelaktionen und Entdeckertouren für Kinder und Familien. Das Angebot richtet sich besonders an Grundschulkinder und jüngere Entdecker.",
+      "enabled": true
     }
   ]
 }

@@ -11,9 +11,9 @@
     "weekend_start": "2026-12-04",
     "weekend_end": "2026-12-06",
     "weekend_label": "4.–6. Dezember 2026",
-    "last_updated": "2026-12-03T06:48:52Z",
+    "last_updated": "2026-12-04T13:46:30Z",
     "last_updated_display": "3. Dezember 2026, 07:48 Uhr",
-    "sources_checked_count": 46,
+    "sources_checked_count": 47,
     "total_events": 0,
     "sources_with_events_count": 0
   },
@@ -639,6 +639,19 @@
       "type_label": "Theater, Bühne & Konzerte",
       "type_icon": "🎭",
       "description": "Führendes Kinder- und Jugendtheater in Straßburg mit visuellem Figuren-, Objekt- und Bewegungstheater, das sich ideal für bilinguale oder deutschsprachige Kinder ab 4 Jahren eignet.",
+      "events_count": 0,
+      "selected_events": []
+    },
+    {
+      "id": "nazka-karlsruhe",
+      "name": "Naturschutzzentrum Karlsruhe-Rappenwört",
+      "region": "Karlsruhe",
+      "country": "DE",
+      "url": "https://www.nazka.de",
+      "type": "nature_center",
+      "type_label": "Natur, Tierpark & Freizeitpark",
+      "type_icon": "🌲",
+      "description": "Das Naturschutzzentrum in den Rheinauen veranstaltet regelmäßig naturpädagogische Führungen, Bastelaktionen und Entdeckertouren für Kinder und Familien. Das Angebot richtet sich besonders an Grundschulkinder und jüngere Entdecker.",
       "events_count": 0,
       "selected_events": []
     }
