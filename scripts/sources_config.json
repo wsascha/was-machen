@@ -535,6 +535,16 @@
       "type": "nature_center",
       "description": "Das Naturschutzzentrum in den Rheinauen veranstaltet regelmäßig naturpädagogische Führungen, Bastelaktionen und Entdeckertouren für Kinder und Familien. Das Angebot richtet sich besonders an Grundschulkinder und jüngere Entdecker.",
       "enabled": true
+    },
+    {
+      "id": "museum-offenburg",
+      "name": "Museum im Ritterhaus Offenburg",
+      "region": "Ortenau",
+      "country": "DE",
+      "url": "https://www.museum-offenburg.de",
+      "type": "museum",
+      "description": "Das kultur- und naturgeschichtliche Museum bietet ein vielfältiges Veranstaltungsprogramm mit Kinderworkshops, Erlebnisführungen und Familiensonntagen.",
+      "enabled": true
     }
   ]
 }

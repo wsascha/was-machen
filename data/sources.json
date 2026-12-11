@@ -11,9 +11,9 @@
     "weekend_start": "2026-12-11",
     "weekend_end": "2026-12-13",
     "weekend_label": "11.–13. Dezember 2026",
-    "last_updated": "2026-12-09T20:19:15Z",
+    "last_updated": "2026-12-11T19:08:30Z",
     "last_updated_display": "9. Dezember 2026, 21:19 Uhr",
-    "sources_checked_count": 47,
+    "sources_checked_count": 48,
     "total_events": 10,
     "sources_with_events_count": 16
   },
@@ -732,6 +732,19 @@
       "type_label": "Natur, Tierpark & Freizeitpark",
       "type_icon": "🌲",
       "description": "Das Naturschutzzentrum in den Rheinauen veranstaltet regelmäßig naturpädagogische Führungen, Bastelaktionen und Entdeckertouren für Kinder und Familien. Das Angebot richtet sich besonders an Grundschulkinder und jüngere Entdecker.",
+      "events_count": 0,
+      "selected_events": []
+    },
+    {
+      "id": "museum-offenburg",
+      "name": "Museum im Ritterhaus Offenburg",
+      "region": "Ortenau",
+      "country": "DE",
+      "url": "https://www.museum-offenburg.de",
+      "type": "museum",
+      "type_label": "Museum, Schloss & Kunst",
+      "type_icon": "🏛️",
+      "description": "Das kultur- und naturgeschichtliche Museum bietet ein vielfältiges Veranstaltungsprogramm mit Kinderworkshops, Erlebnisführungen und Familiensonntagen.",
       "events_count": 0,
       "selected_events": []
     }
