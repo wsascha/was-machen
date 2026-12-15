@@ -8,14 +8,14 @@
       "max_drive_minutes": 60
     },
     "target_age_group": "4–9 Jahre (Kita & Grundschule)",
-    "weekend_start": "2026-12-11",
-    "weekend_end": "2026-12-13",
-    "weekend_label": "11.–13. Dezember 2026",
-    "last_updated": "2026-12-11T19:08:30Z",
-    "last_updated_display": "9. Dezember 2026, 21:19 Uhr",
+    "weekend_start": "2026-12-18",
+    "weekend_end": "2026-12-20",
+    "weekend_label": "18.–20. Dezember 2026",
+    "last_updated": "2026-12-15T00:59:54Z",
+    "last_updated_display": "15. Dezember 2026, 01:59 Uhr",
     "sources_checked_count": 48,
     "total_events": 10,
-    "sources_with_events_count": 16
+    "sources_with_events_count": 15
   },
   "source_types": {
     "family_portal": {
@@ -57,8 +57,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "buehler-adventsmarkt-buergerhaus-2026-12-11",
-          "title": "Bühler Adventszauber & Familienprogramm"
+          "id": "buehler-adventsmarkt-eisbahn-2026-12-18",
+          "title": "Bühler Adventsmarkt & Wintertraum mit Kinder-Eislauf"
         }
       ]
     },
@@ -75,8 +75,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "buehler-adventsmarkt-buergerhaus-2026-12-11",
-          "title": "Bühler Adventszauber & Familienprogramm"
+          "id": "buehler-adventsmarkt-eisbahn-2026-12-18",
+          "title": "Bühler Adventsmarkt & Wintertraum mit Kinder-Eislauf"
         }
       ]
     },
@@ -106,8 +106,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "toccarion-baden-baden-2026-12-12",
-          "title": "TOCCARION Kinder-Musik-Welt: Winterliche Klangreise"
+          "id": "toccarion-baden-baden-klangwerkstatt-2026-12-19",
+          "title": "Klingende Weihnachtswelt im TOCCARION"
         }
       ]
     },
@@ -121,11 +121,15 @@
       "type_label": "Theater, Bühne & Konzerte",
       "type_icon": "🎭",
       "description": "Gastspiele, Figurentheater im Runden Saal des Kurhauses und saisonale Familien-Highlights.",
-      "events_count": 1,
+      "events_count": 2,
       "selected_events": [
         {
-          "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-12",
-          "title": "Familien-Weihnachtsmärchen im Theater Baden-Baden"
+          "id": "toccarion-baden-baden-klangwerkstatt-2026-12-19",
+          "title": "Klingende Weihnachtswelt im TOCCARION"
+        },
+        {
+          "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-19",
+          "title": "Weihnachtsmärchen auf der großen Bühne: Peterchens Mondfahrt"
         }
       ]
     },
@@ -142,8 +146,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-12",
-          "title": "Familien-Weihnachtsmärchen im Theater Baden-Baden"
+          "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-19",
+          "title": "Weihnachtsmärchen auf der großen Bühne: Peterchens Mondfahrt"
         }
       ]
     },
@@ -173,8 +177,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "unimog-museum-gaggenau-2026-12-12",
-          "title": "Unimog-Museum Gaggenau: Technik erleben & Mitfahren"
+          "id": "unimog-museum-winter-parcours-2026-12-19",
+          "title": "Winter-Werkstatt & Außenparcours im Unimog-Museum"
         }
       ]
     },
@@ -217,8 +221,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "nationalparkzentrum-ruhestein-2026-12-12",
-          "title": "Nationalparkzentrum Ruhestein: Winterwald & Ausstellung"
+          "id": "nationalpark-ruhestein-wintertiere-2026-12-20",
+          "title": "Tierspuren im Schnee & Wipfelbrücke im Nationalparkzentrum Ruhestein"
         }
       ]
     },
@@ -232,8 +236,13 @@
       "type_label": "Natur, Tierpark & Freizeitpark",
       "type_icon": "🌲",
       "description": "Naturpädagogische Familienprogramme rund um Hochmoor, Wildgehege und Auerhahn.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "infozentrum-kaltenbronn-wintermoor-fackeln-2026-12-19",
+          "title": "Advents-Fackelwanderung & Moor-Geheimnisse am Kaltenbronn"
+        }
+      ]
     },
     {
       "id": "schloss-ettlingen",
@@ -258,11 +267,15 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Umfassendster tagesaktueller Familienkalender für Karlsruhe, Ettlingen, Bruchsal und die TechnologieRegion.",
-      "events_count": 1,
+      "events_count": 2,
       "selected_events": [
         {
-          "id": "marotte-figurentheater-karlsruhe-2026-12-12",
-          "title": "marotte Figurentheater Karlsruhe: Winterliche Puppenbühne"
+          "id": "marotte-karlsruhe-morgen-findus-2026-12-20",
+          "title": "Morgen, Findus, wird's was geben – marotte Figurentheater"
+        },
+        {
+          "id": "planet-ka-karlsruhe-weihnachtsstern-2026-12-20",
+          "title": "Das Geheimnis des Weihnachtssterns – PLANET KA"
         }
       ]
     },
@@ -279,8 +292,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "smnk-naturkundemuseum-karlsruhe-2026-12-12",
-          "title": "Naturkundemuseum Karlsruhe (SMNK): Eiszeit, Dinos & Vivarium"
+          "id": "smnk-karlsruhe-eiszeit-familientour-2026-12-19",
+          "title": "Dinos, Mammuts & Tiefsee: Familien-Expedition im Naturkundemuseum"
         }
       ]
     },
@@ -297,8 +310,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "marotte-figurentheater-karlsruhe-2026-12-12",
-          "title": "marotte Figurentheater Karlsruhe: Winterliche Puppenbühne"
+          "id": "marotte-karlsruhe-morgen-findus-2026-12-20",
+          "title": "Morgen, Findus, wird's was geben – marotte Figurentheater"
         }
       ]
     },
@@ -325,13 +338,8 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Medienkunst, zkm_gameplay, Art-Action!-Sonntage und Robotik-/Kreativ-Workshops.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "zkm-karlsruhe-familienprogramm-2026-12-12",
-          "title": "ZKM Karlsruhe: Interaktive Spielwelten & Medienkunst für Kids"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "planet-ka-karlsruhe",
@@ -343,8 +351,13 @@
       "type_label": "Wissenschaft, Technik & Planetarium",
       "type_icon": "🔬",
       "description": "360°-Fulldome-Sternenshows und Kinderprogramme auf dem Kreativpark Alter Schlachthof.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "planet-ka-karlsruhe-weihnachtsstern-2026-12-20",
+          "title": "Das Geheimnis des Weihnachtssterns – PLANET KA"
+        }
+      ]
     },
     {
       "id": "naturkundemuseum-ka",
@@ -359,8 +372,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "smnk-naturkundemuseum-karlsruhe-2026-12-12",
-          "title": "Naturkundemuseum Karlsruhe (SMNK): Eiszeit, Dinos & Vivarium"
+          "id": "smnk-karlsruhe-eiszeit-familientour-2026-12-19",
+          "title": "Dinos, Mammuts & Tiefsee: Familien-Expedition im Naturkundemuseum"
         }
       ]
     },
@@ -429,8 +442,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "le-vaisseau-strasbourg-2026-12-12",
-          "title": "Le Vaisseau Straßburg: Zweisprachiges Kinder-Wissenschaftszentrum"
+          "id": "le-vaisseau-strasbourg-winter-entdecker-2026-12-19",
+          "title": "Winter-Entdeckerwelt & Maker-Labor im Le Vaisseau"
         }
       ]
     },
@@ -473,8 +486,8 @@
       "events_count": 1,
       "selected_events": [
         {
-          "id": "le-vaisseau-strasbourg-2026-12-12",
-          "title": "Le Vaisseau Straßburg: Zweisprachiges Kinder-Wissenschaftszentrum"
+          "id": "le-vaisseau-strasbourg-winter-entdecker-2026-12-19",
+          "title": "Winter-Entdeckerwelt & Maker-Labor im Le Vaisseau"
         }
       ]
     },
@@ -488,13 +501,8 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Großer Veranstaltungskalender für Kinderfeste, Märkte, Ausstellungen und Shows im Elsass.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "weihnachtsmarkt-haguenau-elsass-2026-12-12",
-          "title": "Weihnachtsmarkt Haguenau: Elsässischer Zauber & Krippenpfad"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "soufflenheim-haguenau-tourisme",
@@ -506,13 +514,8 @@
       "type_label": "Stadt- & Tourismus-Kalender",
       "type_icon": "🏙️",
       "description": "Töpferwerkstätten in Soufflenheim, Waldspielplatz Gros Chêne und erste Dorf-Weihnachtsmärkte im Nord-Elsass.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "weihnachtsmarkt-haguenau-elsass-2026-12-12",
-          "title": "Weihnachtsmarkt Haguenau: Elsässischer Zauber & Krippenpfad"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "palais-pain-depices-gertwiller",
