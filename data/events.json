@@ -8,308 +8,315 @@
       "max_drive_minutes": 60
     },
     "target_age_group": "4–9 Jahre (Kita & Grundschule)",
-    "weekend_start": "2026-12-11",
-    "weekend_end": "2026-12-13",
-    "weekend_label": "11.–13. Dezember 2026",
-    "last_updated": "2026-12-09T20:19:15Z",
-    "last_updated_display": "9. Dezember 2026, 21:19 Uhr",
-    "sources_checked_count": 47,
+    "weekend_start": "2026-12-18",
+    "weekend_end": "2026-12-20",
+    "weekend_label": "18.–20. Dezember 2026",
+    "last_updated": "2026-12-15T00:59:54Z",
+    "last_updated_display": "15. Dezember 2026, 01:59 Uhr",
+    "sources_checked_count": 48,
     "total_events": 10,
-    "sources_with_events_count": 16
+    "sources_with_events_count": 15
   },
   "events": [
     {
-      "id": "le-vaisseau-strasbourg-2026-12-12",
-      "title": "Le Vaisseau Straßburg: Zweisprachiges Kinder-Wissenschaftszentrum",
-      "subtitle": "Bauen, Forschen, Wasser-Experimente und Winterprogramm für Kinder von 3–12 Jahren",
-      "short_pin_label": "Le Vaisseau (DE/FR) ",
-      "category": "museum",
+      "id": "le-vaisseau-strasbourg-winter-entdecker-2026-12-19",
+      "title": "Winter-Entdeckerwelt & Maker-Labor im Le Vaisseau",
+      "subtitle": "Wissenschaft zum Anfassen, Bauen und Experimentieren für neugierige Forscherkids",
+      "short_pin_label": "Le Vaisseau Straßburg",
+      "category": "creative",
       "weather_type": "indoor",
       "country": "FR",
-      "language_badge": "Zweisprachig (DE / FR) ",
+      "language_badge": "Vollständig Deutsch & Französisch",
       "region": "Elsass / Straßburg",
       "city": "Strasbourg",
       "venue_name": "Le Vaisseau",
       "address": "1 bis Rue Philippe Dollinger, 67100 Strasbourg",
       "coordinates": {
-        "lat": 48.5724,
-        "lon": 7.7717
+        "lat": 48.5731,
+        "lon": 7.7719
       },
       "drive_minutes_from_buehl": 45,
-      "distance_km_from_buehl": 45,
+      "distance_km_from_buehl": 55,
       "days": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "date_display": "Fr, 11.12. – So, 13.12.2026 · 10:00–18:00 Uhr",
+      "date_display": "Sa, 19.12. & So, 20.12.2026 · 10:00–18:00 Uhr",
       "duration_display": "3–4 Stunden",
       "family_score": 9.6,
-      "summary": "Das Paradies für kleine Forscher gleich hinter der Grenze: Im Le Vaisseau wird an über 130 Stationen gebaut, gepumpt, experimentiert und gespielt – alles konsequent auf Deutsch und Französisch.",
-      "detailed_description": "Le Vaisseau in Straßburg ist eines der besten Mitmach-Wissenschaftszentren im gesamten Oberrheinraum und liegt nur rund 45 Minuten von Bühl entfernt. In verschiedenen Themenwelten errichten Kinder mit Schaumstoffziegeln riesige Häuser auf der Baustelle, steuern Schleusen im Wasserbereich, erkunden den menschlichen Körper oder beobachten den Ameisenhügel. Im Dezember sorgen weihnachtliche Bastel- und Experimentierimpulse für zusätzliche Winterstimmung – perfekt für einen grenzüberschreitenden Familienausflug ohne Sprachbarriere.",
+      "summary": "Das Flaggschiff für junge Forscher im Elsass: 130 Mitmachstationen, riesige Wasserbaustelle und Licht-Experimente.",
+      "detailed_description": "Das Wissenschaftszentrum 'Le Vaisseau' in Straßburg ist komplett dreisprachig aufgebaut (DE/FR/EN) und richtet sich gezielt an 3- bis 12-Jährige. An diesem Winterwochenende steht das Labor unter dem Motto 'Licht, Schatten & Wintersterne'. Kinder ziehen Bauhelme auf der Minibaustelle an, stauen Wasserbäche, ergründen physikalische Phänomene und erforschen die Funktionsweise des menschlichen Körpers.",
       "age_suitability": {
         "min": 4,
         "max": 9,
         "label": "4–9 Jahre",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Spezielle Baustelle, Wasserwelt und Sensorik-Bereiche sind ideal für 4–5-Jährige.",
-        "notes_6_9": "Naturwissenschaftliche Phänomene, Technik und Rätsel fesseln Grundschulkinder stundenlang."
+        "notes_4_5": "Die Wasserwelt mit Kurbeln und Schleusen sowie der 'Chantier' (Kinder-Baustelle mit Schaumstoffsteinen) begeistern 4- bis 5-Jährige restlos.",
+        "notes_6_9": "Knifflige Logikrätsel, Stop-Motion-Animationen und das Lichtlabor fordern Grundschüler heraus."
       },
-      "parking_info": "Eigener kostenfreier bzw. sehr günstiger Besucherparkplatz direkt am Haus.",
-      "booking_info": "Online-Ticketbuchung vorab stark empfohlen, besonders an Adventswochenenden.",
+      "parking_info": "Großer, gebührenfreier Besucherparkplatz direkt vor dem Haupteingang.",
+      "booking_info": "Online-Ticketkauf über die Website empfohlen, um Wartezeiten an der Kasse zu vermeiden.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 10.0,
-          "reason": "Jeder Raum ist genau auf Kinder zwischen 3 und 12 Jahren abgestimmt."
+          "score": 9.9,
+          "reason": "Konzept exakt auf Kindergarten- und Grundschulkinder ausgerichtet; Anfassen ausdrücklich erwünscht."
         },
         "experience_value": {
-          "score": 10.0,
-          "reason": "Höchster Spaß- und Lerneffekt der Region."
+          "score": 9.8,
+          "reason": "Herausragender Mitmachwert; Kinder sind stundenlang mit allen Sinnen beschäftigt."
         },
         "weather_suitability": {
           "score": 10.0,
-          "reason": "Vollständig indoor und ideal für kalte Dezembertage."
+          "reason": "Komplett überdacht, warm, geräumig und wetterunabhängig."
         },
         "relaxation_parents": {
           "score": 9.0,
-          "reason": "Kinder sind sicher und begeistert beschäftigt; gute Sitzmöglichkeiten."
+          "reason": "Sehr sichere Umgebung, breite Gänge, Picknickzone und entspannte Atmosphäre."
         },
         "travel_parking": {
-          "score": 8.5,
-          "reason": "45 Min. über die A5/A35 oder Kehl, eigene Parkplätze direkt vor der Tür."
+          "score": 8.8,
+          "reason": "Ca. 45 Min. ab Bühl über die Rheinbrücke; eigener kostenloser Parkplatz am Gebäude."
         },
         "infrastructure_food": {
-          "score": 9.0,
-          "reason": "Picknickbereich für Mitgebrachtes sowie Café/Bistro, Top-Familientoiletten."
+          "score": 9.4,
+          "reason": "Große Indoor-Picknickzone für mitgebrachte Vesper sowie eine Cafeteria; vorbildliche Sanitäranlagen."
         },
         "language_accessibility": {
-          "score": 9.5,
-          "reason": "Alle Beschriftungen und viele Animationen sind zweisprachig auf Deutsch und Französisch."
+          "score": 10.0,
+          "reason": "Alle Stationen, Schilder und Betreuer sind konsequent zweisprachig deutsch und französisch."
         }
       },
       "pros": [
-        "Konsequent zweisprachig (Deutsch und Französisch) ",
-        "Überragende Auswahl an Mitmachstationen für 4–9 Jahre",
-        "Eigener Parkplatz außerhalb der vollen Straßburger Innenstadt"
+        "100% Mitmach-Garantie: Berühren und Ausprobieren ist Pflicht",
+        "Vollständig zweisprachig auf Deutsch bedienbar",
+        "Riesige Picknickzone ermöglicht günstige Eigenversorgung"
       ],
       "tips_and_watchouts": [
-        "Wechselshirt oder Ärmelschutz für die Wasserstationen einpacken",
-        "Tickets unbedingt online buchen, da im Advent viele Familien kommen"
+        "Wechselkleidung oder kleine Ärmel-Schürze für die Wasserstationen einpacken",
+        "Eigenes Vesper für die großzügige Picknickhalle mitbringen"
       ],
       "tags": [
-        "Wissenschaft",
+        "Science Center",
         "Mitmachmuseum",
         "Elsass",
         "Straßburg",
-        "Indoor"
+        "Experimentieren",
+        "Wasserbaustelle"
       ],
       "sources": [
         {
-          "name": "Le Vaisseau Strasbourg – Wissenschaftszentrum für Kinder (DE/FR) ",
+          "name": "Le Vaisseau Strasbourg – Wissenschaftszentrum für Kinder (DE/FR)",
           "url": "https://www.levaisseau.com/"
         },
         {
-          "name": "Kidiklik Alsace – Sorties Enfants & Famille (Bas-Rhin 67) ",
+          "name": "Kidiklik Alsace – Sorties Enfants & Famille (Bas-Rhin 67)",
           "url": "https://67.kidiklik.fr/"
         }
       ],
-      "price_info": "Eintritt ca. 12 EUR pro Person, Familien- bzw. Gruppentarife verfügbar (Kinder unter 3 frei)."
+      "price_info": "Familienticket (4 Personen) ca. 32,00 €, Einzelticket ca. 10,00 € (Kinder unter 3 frei)."
     },
     {
-      "id": "toccarion-baden-baden-2026-12-12",
-      "title": "TOCCARION Kinder-Musik-Welt: Winterliche Klangreise",
-      "subtitle": "Interaktive Musik-Erlebniswelt im Festspielhaus Baden-Baden",
-      "short_pin_label": "TOCCARION Klangwelt",
+      "id": "toccarion-baden-baden-klangwerkstatt-2026-12-19",
+      "title": "Klingende Weihnachtswelt im TOCCARION",
+      "subtitle": "Musikinstrumente ausprobieren, Rhythmus spüren und Schall sichtbar machen",
+      "short_pin_label": "TOCCARION Baden-Baden",
       "category": "creative",
       "weather_type": "indoor",
       "country": "DE",
       "language_badge": null,
       "region": "Baden-Baden",
       "city": "Baden-Baden",
-      "venue_name": "TOCCARION im Festspielhaus Baden-Baden",
+      "venue_name": "TOCCARION in der Kinder-Musik-Welt (Festspielhaus)",
       "address": "Beim Alten Bahnhof 2, 76530 Baden-Baden",
       "coordinates": {
-        "lat": 48.7675,
-        "lon": 8.2323
+        "lat": 48.7667,
+        "lon": 8.2307
       },
       "drive_minutes_from_buehl": 18,
-      "distance_km_from_buehl": 14,
+      "distance_km_from_buehl": 15,
       "days": [
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "date_display": "Sa, 12.12. & So, 13.12.2026 · geführte Zeitfenster 10:00–17:00 Uhr",
-      "duration_display": "2 Stunden",
-      "family_score": 9.4,
-      "summary": "In der von der Sigmund Kiener Stiftung betriebenen Musik-Erlebniswelt dürfen Kinder nach Herzenslust Instrumente testen, auf Klangteppichen springen und Klänge selbst erzeugen.",
-      "detailed_description": "Das TOCCARION im historischen Teil des Festspielhauses Baden-Baden ist speziell für Kinder konzipiert und macht Musik mit allen Sinnen begreifbar. In kleinen, begleiteten Gruppen erkunden Familien die verschiedenen Themenräume: vom Dirigentenpult über begehbare Klaviertasten bis zur Instrumentenwerkstatt. Gerade an kalten Dezembertagen bietet die warme, spielerische Atmosphäre ein außergewöhnliches Indoor-Highlight.",
+      "date_display": "Sa, 19.12. & So, 20.12.2026 · Führungen um 11:00 Uhr, 13:30 Uhr und 15:30 Uhr",
+      "duration_display": "ca. 1,5 Stunden",
+      "family_score": 9.5,
+      "summary": "Die von der Sigmund Kiener Stiftung initiierte Erlebniswelt lässt Kinder Töne hüpfen, Geigen streichen und ein Orchester leiten.",
+      "detailed_description": "Im wunderschönen Fürstenbahnhof des Festspielhauses Baden-Baden tauchen Kinder in die Welt der Musik ein. Begleitet von geschulten Musiklotsen probieren sie echte Orchesterinstrumente aus, testen das riesige begehbare Rhythmus-Radar, lassen Noten über den Boden rollen und singen gemeinsam weihnachtliche Lieder. Durch die Begrenzung auf kleine Gruppen bleibt es persönlich und intensiv.",
       "age_suitability": {
         "min": 4,
         "max": 9,
-        "label": "4–9 Jahre (ideal ab 5 Jahren, auch für 4-Jährige toll begleitet durch Eltern",
+        "label": "5–9 Jahre (ab 4 Jahren mit Begleitung)",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Haptische Klangstationen und Bewegungsspiele begeistern schon Vierjährige.",
-        "notes_6_9": "Schulkinder entdecken Rhythmus, Noten und echte Orchesterinstrumente eigenständig."
+        "notes_4_5": "Das Wandklavier zum Draufrumtrampeln und Geräusche-Erraten begeistert die Jüngsten.",
+        "notes_6_9": "Das echte Anblasen von Blechblasinstrumenten und das digitale Dirigieren fordern Grundschulkinder heraus."
       },
-      "parking_info": "Tiefgarage Festspielhaus direkt am Haus (kostenpflichtig, direkter Zugang zum Vorplatz).",
-      "booking_info": "Unbedingt vorab online feste Besuchszeitfenster (Timeslots) buchen, da die Gruppengröße begrenzt ist.",
+      "parking_info": "Parkgarage Festspielhaus direkt nebenan oder Parkhaus Zentrum (ca. 4 Min. Fußweg).",
+      "booking_info": "Voranmeldung online über die Festspielhaus-Website zwingend erforderlich, da nur geführte Kleingruppen zugelassen sind.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 9.5,
-          "reason": "Maßgeschneidert für genau diese Altersgruppe mit spielerischer Führung."
+          "score": 9.6,
+          "reason": "Spielerische, interaktive Vermittlung von Klang und Takt ohne Leistungsdruck."
         },
         "experience_value": {
-          "score": 9.5,
-          "reason": "Einzigartiges Mitmachkonzept auf höchstem Niveau."
+          "score": 9.7,
+          "reason": "Einzigartige Stationen, die man nirgendwo sonst in der Region ausprobieren kann."
         },
         "weather_suitability": {
           "score": 10.0,
-          "reason": "Komplett wetterunabhängiges Indoor-Erlebnis."
+          "reason": "Edle, warme Innenräume im historischen Bahnhofsgebäude."
         },
         "relaxation_parents": {
-          "score": 9.0,
-          "reason": "Geführte Struktur nimmt Eltern Organisationsstress ab und macht selbst Spaß."
+          "score": 9.2,
+          "reason": "Geschulte Lotsen leiten die Kinder professionell an; Eltern können staunen und mitmusizieren."
         },
         "travel_parking": {
-          "score": 9.0,
-          "reason": "Nur ca. 18 Minuten ab Bühl, Tiefgarage direkt nebenan."
+          "score": 9.2,
+          "reason": "Nur ca. 18 Minuten Autofahrt von Bühl; Parkhaus direkt an der Spielstätte."
         },
         "infrastructure_food": {
           "score": 8.5,
-          "reason": "Moderne Sanitäranlagen, Garderobe und Gastronomie in unmittelbarer Umgebung."
+          "reason": "Gastronomie des Festspielhauses und Innenstadt-Cafés in unmittelbarer Reichweite."
         },
         "language_accessibility": {
-          "score": 10.0,
-          "reason": "Deutschsprachige Begleitung, vieles auch intuitiv erlebbar."
+          "score": 9.5,
+          "reason": "Deutschsprachige Führung, Musik als universelle Weltsprache spricht alle Kinder an."
         }
       },
       "pros": [
-        "Alles darf angefasst und ausprobiert werden",
-        "Sehr kurze Fahrzeit aus Bühl",
-        "Perfekte Schlechtwetter-Alternative im Winter"
+        "Sehr exklusives Erlebnis durch kleine Gruppengrößen",
+        "Echte Musikinstrumente zum Anfassen und Ausprobieren",
+        "Geringe Fahrzeit ab Bühl (unter 20 Minuten)"
       ],
       "tips_and_watchouts": [
-        "Tickets frühzeitig online reservieren, Wochenend-Slots sind beliebt",
-        "Rutschfeste Socken oder bequeme Schuhe sind praktisch"
+        "Führungstickets rechtzeitig vorab im Festspielhaus-Webshop buchen",
+        "Bequeme Socken oder Hausschuhe einpacken, da Teile des Parketts auf Socken begangen werden"
       ],
       "tags": [
         "Musik",
+        "Klang",
         "Mitmachmuseum",
-        "Indoor",
         "Baden-Baden",
+        "Instrumente",
         "Festspielhaus"
       ],
       "sources": [
         {
-          "name": "TOCCARION Kinder-Musik-Welt Baden-Baden (Festspielhaus) ",
+          "name": "TOCCARION Kinder-Musik-Welt Baden-Baden (Festspielhaus)",
           "url": "https://toccarion.de/programm/"
+        },
+        {
+          "name": "Baden-Baden Events & Kurhaus Kinderprogramm",
+          "url": "https://www.badenbadenevents.de/"
         }
       ],
-      "price_info": "Kinder und Erwachsene je ca. 10–14 EUR, Familienkarten verfügbar (siehe Website)."
+      "price_info": "Kinder ca. 5,00 €, Erwachsene ca. 8,00 € (Lotsenführung inklusive)."
     },
     {
-      "id": "marotte-figurentheater-karlsruhe-2026-12-12",
-      "title": "marotte Figurentheater Karlsruhe: Winterliche Puppenbühne",
-      "subtitle": "Liebevolles Figurentheater für Kinder ab 4 Jahren am Nachmittag",
-      "short_pin_label": "marotte Figurentheater",
-      "category": "theater",
+      "id": "smnk-karlsruhe-eiszeit-familientour-2026-12-19",
+      "title": "Dinos, Mammuts & Tiefsee: Familien-Expedition im Naturkundemuseum",
+      "subtitle": "Das lebendige Naturmuseum mit Riesenaquarium und echten Skeletten",
+      "short_pin_label": "Naturkundemuseum Karlsruhe",
+      "category": "museum",
       "weather_type": "indoor",
       "country": "DE",
       "language_badge": null,
       "region": "Karlsruhe",
       "city": "Karlsruhe",
-      "venue_name": "marotte Figurentheater",
-      "address": "Kaiserallee 11, 76133 Karlsruhe",
+      "venue_name": "Staatliches Museum für Naturkunde Karlsruhe (SMNK)",
+      "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
       "coordinates": {
-        "lat": 49.0099,
-        "lon": 8.3879
+        "lat": 49.0069,
+        "lon": 8.3986
       },
-      "drive_minutes_from_buehl": 42,
-      "distance_km_from_buehl": 45,
+      "drive_minutes_from_buehl": 35,
+      "distance_km_from_buehl": 46,
       "days": [
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "date_display": "Sa, 12.12. & So, 13.12.2026 · Vorstellungen i. d. R. 14:30 & 16:00 Uhr",
-      "duration_display": "1–1,5 Stunden",
-      "family_score": 9.2,
-      "summary": "Klein, gemütlich und voller Magie: Das Karlsruher Kult-Figurentheater spielt am Wochenende fantasievolle Kinderstücke mit handgefertigten Puppen.",
-      "detailed_description": "Die marotte zählt zu den bekanntesten Figurentheatern Süddeutschlands. Im intimen Theatersaal sitzen Kinder ganz nah am Geschehen und werden von lebendig geführten Tisch-, Stab- und Handpuppen in fantasievolle Märchen- und Winterwelten entführt. Durch die kompakte Spieldauer von rund 45 bis 55 Minuten bleiben auch Vierjährige konzentriert dabei, während Sechs- bis Neunjährige den feinen Humor genießen.",
+      "date_display": "Fr, 18.12. bis So, 20.12.2026 · Fr 09:00–17:00 Uhr, Sa/So 10:00–18:00 Uhr",
+      "duration_display": "2–3,5 Stunden",
+      "family_score": 9.4,
+      "summary": "Vom Korallenriff bis zu lebensgroßen Flugsauriern: Ein absoluter Renner für Regentage und neugierige Kinder.",
+      "detailed_description": "Das SMNK am Friedrichsplatz gehört zu den beliebtesten Familienzielen der Region. Die riesigen Schau-Aquarien mit Riffhaien, Doktorfischen und bunten Korallen fesseln schon die Kleinsten. In der Saurier- und Eiszeitausstellung begegnen die Kinder lebensgroßen Rekonstruktionen von Riesenhirschen, Höhlenbären und Pterosauriern. An den Mitmach-Stationen der Dauerausstellung können Knochen ertastet und Lupen bedient werden.",
       "age_suitability": {
         "min": 4,
         "max": 9,
         "label": "4–9 Jahre",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Perfekte Stücklänge und persönliche Nähe zur Bühne ohne Gruselfaktor.",
-        "notes_6_9": "Wortwitz, detailreiche Kulissen und lebendiges Puppenspiel begeistern auch ältere Kinder."
+        "notes_4_5": "Das Vivarium mit bunten Tropenfischen, Haien und Schildkröten lässt 4- bis 5-Jährige staunen.",
+        "notes_6_9": "Die Dinosaurier-Modelle, Fossilien und die Mikroskopier-Stationen sind ideal für Grundschüler."
       },
-      "parking_info": "Parkhaus Luisenstraße oder Parkgarage am Mühlburger Tor fußläufig erreichbar; alternativ Anfahrt mit der S-Bahn/Tram bis Mühlburger Tor.",
-      "booking_info": "Karten unbedingt online über den Spielplan reservieren, da die Plätze begrenzt sind.",
+      "parking_info": "Parkhaus Friedrichsplatz direkt unter dem Vorplatz (Aufzug führt nah ans Museum).",
+      "booking_info": "Tickets bequem an der Tageskasse oder vorab online erhältlich; kein Vorab-Zeitslot zwingend nötig.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 9.5,
-          "reason": "Altersangaben sind punktgenau auf Kindergarten- und Grundschulkinder zugeschnitten."
+          "score": 9.7,
+          "reason": "Breites Spektrum von bunten Fischen bis zu Mammuts deckt Kindergarten- bis Grundschulalter ideal ab."
         },
         "experience_value": {
-          "score": 9.5,
-          "reason": "Künstlerisch herausragendes, sehr persönliches Theatererlebnis."
+          "score": 9.6,
+          "reason": "Eines der besten Naturkundemuseen Südwestdeutschlands mit echten Haien und Großdinos."
         },
         "weather_suitability": {
           "score": 10.0,
-          "reason": "Komplett drinnen im gemütlichen Theatersaal."
+          "reason": "Vollständig indoor, großzügig geheizt, perfekt für nasskaltes Dezemberwetter."
         },
         "relaxation_parents": {
-          "score": 9.0,
-          "reason": "Kurze, klare Struktur und charmante Atmosphäre auch für Erwachsene."
+          "score": 8.9,
+          "reason": "Sehr kinderfreundliches Aufsichtspersonal, breite Gänge für Kinderwagen, Museumscafé für Pausen."
         },
         "travel_parking": {
-          "score": 7.5,
-          "reason": "Ca. 42 Min. Fahrt ab Bühl; Parken in Karlsruhe Innenstadt kostenpflichtig."
+          "score": 8.8,
+          "reason": "Direkte Parkhausanbindung unter dem Friedrichsplatz, ca. 35 Minuten über die A5."
         },
         "infrastructure_food": {
-          "score": 8.0,
-          "reason": "Kleines Theatercafé/Foyer, zahlreiche Cafés rund um die Kaiserallee."
+          "score": 8.7,
+          "reason": "Café im Museum vorhanden, Innenstadtgastronomie in 2 Minuten Fußweg erreichbar."
         },
         "language_accessibility": {
-          "score": 10.0,
-          "reason": "Deutschsprachig mit sehr klarem, ausdrucksstarkem Spiel."
+          "score": 9.5,
+          "reason": "Anschauliche Schautafeln auf Deutsch und Englisch, interaktive Exponate erklären sich intuitiv."
         }
       },
       "pros": [
-        "Herausragende Qualität beim Puppenspiel",
-        "Perfekte Spieldauer ohne Überforderung",
-        "Große Auswahl an kindgerechten Stücken im Spielplan"
+        "Beeindruckende Kombination aus lebenden Aquarientieren und Fossilien",
+        "Sehr günstiger Familieneintritt",
+        "Parkhaus direkt unter dem Museumsvorplatz"
       ],
       "tips_and_watchouts": [
-        "Online-Spielplan checken, welches Stück exakt an diesem Samstag/Sonntag läuft",
-        "Mindestens 20 Minuten vor Beginn da sein für freie Platzwahl bzw. gute Kindersitze"
+        "Die Fütterung im großen Korallenbecken (meist nachmittags) nicht verpassen",
+        "Garderobenschränke im Untergeschoss nutzen, um Winterjacken nicht tragen zu müssen"
       ],
       "tags": [
-        "Figurentheater",
-        "Puppentheater",
+        "Naturkunde",
+        "Dinosaurier",
+        "Aquarium",
         "Karlsruhe",
-        "Indoor",
-        "Kultur"
+        "Museum",
+        "Winterausflug"
       ],
       "sources": [
         {
-          "name": "marotte Figurentheater Karlsruhe",
-          "url": "https://www.marotte-figurentheater.de/spielplan/"
+          "name": "Staatliches Museum für Naturkunde Karlsruhe (SMNK)",
+          "url": "https://www.smnk.de/"
         },
         {
-          "name": "Karlsruher Kind – Familienmagazin & Terminkalender",
-          "url": "https://www.karlsruher-kind.de/"
+          "name": "KaFaMi – Karlsruher Familienportal",
+          "url": "https://www.kafami.de/"
         }
       ],
-      "price_info": "Kinder ca. 9–10 EUR, Erwachsene ca. 11–13 EUR (siehe Spielplan)."
+      "price_info": "Familienkarte nur ca. 12,00 €. Kinder unter 6 Jahren frei."
     },
     {
-      "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-12",
-      "title": "Familien-Weihnachtsmärchen im Theater Baden-Baden",
-      "subtitle": "Stimmungsvolles Schauspiel für Kinder im historischen Theatersaal",
+      "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-19",
+      "title": "Weihnachtsmärchen auf der großen Bühne: Peterchens Mondfahrt",
+      "subtitle": "Klassisches Familientheater im prunkvollen Baden-Badener Theater",
       "short_pin_label": "Theater Baden-Baden",
       "category": "theater",
       "weather_type": "indoor",
@@ -317,79 +324,79 @@
       "language_badge": null,
       "region": "Baden-Baden",
       "city": "Baden-Baden",
-      "venue_name": "Theater Baden-Baden – Großes Haus",
-      "address": "Goetheplatz 1, 76530 Baden-Baden",
+      "venue_name": "Theater Baden-Baden (Großes Haus)",
+      "address": "Goetheplatz, 76530 Baden-Baden",
       "coordinates": {
-        "lat": 48.7605,
-        "lon": 8.2389
+        "lat": 48.7601,
+        "lon": 8.2384
       },
-      "drive_minutes_from_buehl": 20,
-      "distance_km_from_buehl": 15,
+      "drive_minutes_from_buehl": 19,
+      "distance_km_from_buehl": 16,
       "days": [
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "date_display": "Sa, 12.12. & So, 13.12.2026 · Nachmittagsvorstellungen ca. 15:00 Uhr",
-      "duration_display": "1,5–2 Stunden",
-      "family_score": 9.1,
-      "summary": "Ein Besuch des jährlichen Weihnachtsmärchens im prachtvollen Theater Baden-Baden gehört für viele Familien der Region fest zum Advent.",
-      "detailed_description": "Das Junge Theater Baden-Baden bringt in der Vorweihnachtszeit traditionell ein aufwendig inszeniertes Familienmärchen mit Livemusik, farbenfrohen Kostümen und fantasievollem Bühnenbild auf die große Bühne. Für Kinder zwischen 4 und 9 Jahren ist das Zusammenspiel aus Spannung, Humor und der festlichen Atmosphäre des historischen Hauses am Goetheplatz ein besonderes Kulturerlebnis, das sich wunderbar mit einem kurzen Bummel über den nahen Christkindelsmarkt verbinden lässt.",
+      "date_display": "Sa, 19.12. & So, 20.12.2026 · jeweils 15:00 Uhr",
+      "duration_display": "ca. 70 Minuten (inkl. Pause)",
+      "family_score": 9.3,
+      "summary": "Ein magischer Flug zum Mond mit Herrn Sumsemann, dem Sandmännchen und funkelnden Sternenkindern.",
+      "detailed_description": "Das Theater Baden-Baden verzaubert zur Vorweihnachtszeit alljährlich mit einer aufwendigen Märcheninszenierung für die ganze Familie. In diesem Jahr begleiten die Kinder Peterchen und Anneliese auf ihrer waghalsigen Reise ins Weltall, um das verlorene Beinchen des Maikäfers Sumsemann vom Mond zurückzuholen. Mit phantasievollen Kostümen, Bühnenzauber und Musik im festlich geschmückten Neobarock-Saal.",
       "age_suitability": {
         "min": 4,
         "max": 9,
-        "label": "4–9 Jahre (je nach Stück meist ab 4 oder 5 Jahren empfohlen",
+        "label": "4–9 Jahre",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Sitzerhöhungen vor Ort verfügbar; kindgerechte Spieldauer mit Pause.",
-        "notes_6_9": "Fantasievolle Dialoge und Bühnentechnik fesseln Grundschulkinder."
+        "notes_4_5": "Zauberhafte Lichteffekte und sympathische Bühnenfiguren nehmen jede Angst vor der Dunkelheit.",
+        "notes_6_9": "Die poetische Abenteuergeschichte und der Kampf gegen den Mann im Mond packen Grundschüler."
       },
-      "parking_info": "Kurparkgarage oder Parkgarage Vincenti in 5 Gehminuten Entfernung.",
-      "booking_info": "Vorverkauf über die Theaterkasse oder online empfohlen, Adventswochenenden sind oft ausverkauft.",
+      "parking_info": "Parkgarage Kurhaus / Casino (3 Min. Fußweg über die Kurpromenade).",
+      "booking_info": "Karten über den Webshop des Theaters Baden-Baden oder den Vorverkauf am Goetheplatz sichern.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 9.0,
-          "reason": "Familienstücke werden gezielt für jüngeres Publikum inszeniert."
+          "score": 9.2,
+          "reason": "Klassisches Familienstück mit maßvoller Spannung, passend für 4- bis 9-jährige Kinder."
         },
         "experience_value": {
-          "score": 9.5,
-          "reason": "Echtes Theatergefühl mit großer Bühne und festlichem Rahmen."
+          "score": 9.4,
+          "reason": "Prächtiges Ambiente im Rokoko-Saal, das den Kindern den Glanz echten Theaters vermittelt."
         },
         "weather_suitability": {
           "score": 10.0,
-          "reason": "Vollständig indoor und angenehm warm."
+          "reason": "Beheizter, stilvoller Theatersaal; vor Regen und Schnee geschützt."
         },
         "relaxation_parents": {
-          "score": 8.5,
-          "reason": "Entspanntes gemeinsames Sitzen und Staunen ohne Hektik."
+          "score": 9.0,
+          "reason": "Festliche Stimmung am 4. Advent, kinderfreundliches Einlasspersonal, Garderobe vorhanden."
         },
         "travel_parking": {
-          "score": 8.0,
-          "reason": "20 Minuten Fahrt; Parkhäuser in der Innenstadt im Advent etwas voller."
+          "score": 8.7,
+          "reason": "Rund 19 Minuten von Bühl; Kurhaus-Parkgarage in direkter Nachbarschaft."
         },
         "infrastructure_food": {
-          "score": 8.5,
-          "reason": "Theaterfoyer mit Pausensnacks, Wickel- und WC-Anlagen vor Ort."
+          "score": 8.8,
+          "reason": "Theaterfoyer bietet Brezeln, Limonade und Kaffee; Christkindelsmarkt am Kurhaus direkt nebenan."
         },
         "language_accessibility": {
-          "score": 10.0,
-          "reason": "Hochdeutsch und kindgerecht inszeniert."
+          "score": 9.5,
+          "reason": "Deutscher Text, klar artikuliert durch professionelle Theaterschauspieler."
         }
       },
       "pros": [
-        "Festliche Atmosphäre in echtem Theaterambiente",
-        "Gut kombinierbar mit Baden-Badener Christkindelsmarkt",
-        "Nachmittagszeiten ideal für Familienrhythmus"
+        "Prachtvolles Theatererlebnis im neobarocken Theatersaal",
+        "Kann perfekt mit dem Baden-Badener Christkindelsmarkt nebenan kombiniert werden",
+        "Sehr kurze Fahrt von Bühl"
       ],
       "tips_and_watchouts": [
-        "Rechtzeitig Tickets buchen und aktuelle Altersfreigabe des Spielplans prüfen",
-        "20 Minuten Puffer für die Parkhaussuche im Advent einplanen"
+        "Nach der Aufführung lohnt sich ein kurzer Spaziergang durch die Lichtentaler Allee zum Kurhaus-Weihnachtsmarkt",
+        "Aufgrund hoher Nachfrage rechtzeitig buchen"
       ],
       "tags": [
         "Theater",
-        "Märchen",
-        "Advent",
+        "Weihnachtsmärchen",
         "Baden-Baden",
-        "Kultur"
+        "Bühnenzauber",
+        "Märchen"
       ],
       "sources": [
         {
@@ -401,112 +408,14 @@
           "url": "https://www.badenbadenevents.de/"
         }
       ],
-      "price_info": "Kinderkarten ab ca. 9–12 EUR, Erwachsene ab ca. 16–22 EUR je nach Platzkategorie."
+      "price_info": "Kinder ab ca. 9,00 €, Erwachsene ab ca. 16,00 €."
     },
     {
-      "id": "smnk-naturkundemuseum-karlsruhe-2026-12-12",
-      "title": "Naturkundemuseum Karlsruhe (SMNK): Eiszeit, Dinos & Vivarium",
-      "subtitle": "Lebende Tiere, faszinierende Fossilien und eine warme Halle für kalte Tage",
-      "short_pin_label": "Naturkundemuseum KA",
+      "id": "unimog-museum-winter-parcours-2026-12-19",
+      "title": "Winter-Werkstatt & Außenparcours im Unimog-Museum",
+      "subtitle": "Kräftige PS-Monster, Bastelwerkstatt und spektakuläre Mitfahrten für kleine Technikfans",
+      "short_pin_label": "Unimog-Museum Gaggenau",
       "category": "museum",
-      "weather_type": "indoor",
-      "country": "DE",
-      "language_badge": null,
-      "region": "Karlsruhe",
-      "city": "Karlsruhe",
-      "venue_name": "Staatliches Museum für Naturkunde Karlsruhe",
-      "address": "Erbprinzenstraße 13, 76133 Karlsruhe",
-      "coordinates": {
-        "lat": 49.0074,
-        "lon": 8.4002
-      },
-      "drive_minutes_from_buehl": 43,
-      "distance_km_from_buehl": 46,
-      "days": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "date_display": "Fr, 11.12. – So, 13.12.2026 · Fr 09:30–17:00 Uhr, Sa & So 10:00–18:00 Uhr",
-      "duration_display": "2,5–3,5 Stunden",
-      "family_score": 9.1,
-      "summary": "Im Vivarium schwimmen bunte Riff-Fische und Krebse, während gleich daneben Mammut, Urzeit-Skelette und heimische Waldtiere auf kleine Entdecker warten.",
-      "detailed_description": "Das Staatliche Museum für Naturkunde am Friedrichsplatz ist ein Klassiker für Familienausflüge in der kalten Jahreszeit. Kinder lieben vor allem das lebendige Vivarium mit seinen Reptilien, Amphibien und dem großen Korallenriff-Aquarium sowie die anschaulichen Dioramen mit Bären, Wölfen und Eiszeitriesen. Durch die zentrale Lage lässt sich der Museumsbesuch am dritten Adventswochenende wunderbar mit dem nahen Karlsruher Christkindlesmarkt kombinieren.",
-      "age_suitability": {
-        "min": 4,
-        "max": 9,
-        "label": "4–9 Jahre",
-        "ideal_for_4_5": true,
-        "ideal_for_6_9": true,
-        "notes_4_5": "Aquarien, Terrarien und große Tiermodelle faszinieren auch ohne Lesen.",
-        "notes_6_9": "Saurier, Edelsteine, Vulkane und Themenrätsel wecken Forscherdrang."
-      },
-      "parking_info": "Tiefgarage Friedrichsplatz oder Parkhaus Marktplatz direkt in der Nähe.",
-      "booking_info": "Eintrittskarten unkompliziert an der Museumskasse vor Ort oder online; Familienführungen am Wochenende laut Kalender.",
-      "criteria_ratings": {
-        "age_fit": {
-          "score": 9.5,
-          "reason": "Lebende Tiere plus große Modelle fesseln 4- bis 9-Jährige durchgehend."
-        },
-        "experience_value": {
-          "score": 9.0,
-          "reason": "Hohe Themenvielfalt von Tiefsee bis Eiszeit unter einem Dach."
-        },
-        "weather_suitability": {
-          "score": 10.0,
-          "reason": "Komplett wettergeschütztes Indoor-Programm."
-        },
-        "relaxation_parents": {
-          "score": 8.5,
-          "reason": "Weitläufige Räume, Sitzbänke und ruhige Atmosphäre abseits der Einkaufsstraße."
-        },
-        "travel_parking": {
-          "score": 7.5,
-          "reason": "Ca. 43 Min. ab Bühl; Tiefgarage direkt am Platz, im Advent etwas belebter."
-        },
-        "infrastructure_food": {
-          "score": 8.5,
-          "reason": "Museumscafé, Schließfächer, Aufzüge für Kinderwagen und saubere Wickelräume."
-        },
-        "language_accessibility": {
-          "score": 10.0,
-          "reason": "Deutschsprachig, stark visuell aufgebaut."
-        }
-      },
-      "pros": [
-        "Sehr familienfreundliche Eintrittspreise (Freitagnachmittag oft freier Eintritt in die Dauerausstellung) ",
-        "Lebende Tiere im Vivarium begeistern sofort",
-        "Perfekt kombinierbar mit Bummel über den Friedrichsplatz"
-      ],
-      "tips_and_watchouts": [
-        "Am Freitagnachmittag ab 13 Uhr ist die Dauerausstellung traditionell oft kostenfrei (aktuell auf Website prüfen) ",
-        "Für Kinder eine kleine Entdeckeraufgabe ausdenken (z. B. Lieblingstier suchen)"
-      ],
-      "tags": [
-        "Museum",
-        "Tiere",
-        "Dinosaurier",
-        "Karlsruhe",
-        "Indoor"
-      ],
-      "sources": [
-        {
-          "name": "Staatliches Museum für Naturkunde Karlsruhe (SMNK) ",
-          "url": "https://www.smnk.de/"
-        },
-        {
-          "name": "KaFaMi – Karlsruher Familienportal",
-          "url": "https://www.kafami.de/"
-        }
-      ],
-      "price_info": "Sehr moderat: Erwachsene ca. 6–8 EUR, Kinder/Familien deutlich ermäßigt (Sonderausstellungen ggf. extra)."
-    },
-    {
-      "id": "unimog-museum-gaggenau-2026-12-12",
-      "title": "Unimog-Museum Gaggenau: Technik erleben & Mitfahren",
-      "subtitle": "Starke Fahrzeuge drinnen entdecken und draußen im Außenparcours erleben",
-      "short_pin_label": "Unimog-Museum",
-      "category": "action",
       "weather_type": "mixed",
       "country": "DE",
       "language_badge": null,
@@ -515,77 +424,77 @@
       "venue_name": "Unimog-Museum Gaggenau",
       "address": "An der B 462, Ausfahrt Schloss Rotenfels, 76571 Gaggenau",
       "coordinates": {
-        "lat": 48.8147,
-        "lon": 8.2995
+        "lat": 48.7997,
+        "lon": 8.2974
       },
-      "drive_minutes_from_buehl": 25,
+      "drive_minutes_from_buehl": 20,
       "distance_km_from_buehl": 23,
       "days": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "date_display": "Fr, 11.12. – So, 13.12.2026 · 10:00–17:00 Uhr",
-      "duration_display": "2–3 Stunden",
-      "family_score": 9.0,
-      "summary": "Riesige Räder, historische Feuerwehr- und Winterdienst-Unimogs sowie die spektakuläre Mitfahrt über den schrägen Außenparcours lassen Kinderaugen leuchten.",
-      "detailed_description": "Im Unimog-Museum dreht sich alles um den berühmten Alleskönner aus Gaggenau. In der modernen Ausstellungshalle dürfen Kinder in ausgewählte Fahrerhäuser klettern, Knöpfe bestaunen und spielerische Technikstationen erkunden. Absolutes Highlight am Wochenende ist eine Mitfahrt im echten Unimog über Steigungen, Treppen und Schräglagen auf dem Außengelände – ein unvergessliches Action-Erlebnis für kleine Fahrzeugfans.",
+      "date_display": "Sa, 19.12. & So, 20.12.2026 · 10:00–17:00 Uhr",
+      "duration_display": "2,5–3,5 Stunden",
+      "family_score": 9.3,
+      "summary": "Nervenkitzel auf dem Außenparcours mit 100% Steigung und eine weihnachtliche Holzwerkstatt für Kinderhände.",
+      "detailed_description": "Das Unimog-Museum bietet am vierten Adventswochenende die ideale Mischung aus Action und wetterunabhängigem Museumsspaß. Mutige Familien fahren als Beifahrer über den spektakulären Außenparcours mit Steilkurve und Treppenstufen. Drinnen können Kinder historische Unimogs beklettern, in der Winter-Werkstatt kleine Holzfahrzeuge gestalten und bei einer spannenden Suchrallye das Museum erkunden.",
       "age_suitability": {
         "min": 4,
         "max": 9,
         "label": "4–9 Jahre",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Klettern in große Fahrerhäuser und Feuerwehrfahrzeuge begeistert schon die Kleinen.",
-        "notes_6_9": "Außenparcours-Mitfahrt und Technik-Rallyes treffen genau den Entdeckergeist."
+        "notes_4_5": "Begehbare Führerhäuser, Tret-Unimogs im Foyer und gemütliches Basteln.",
+        "notes_6_9": "Die legendäre Mitfahrt über den 100%-Steigungshügel ist das absolute Highlight."
       },
-      "parking_info": "Großzügiger, kostenfreier Besucherparkplatz direkt vor dem Museumseingang.",
-      "booking_info": "Museumstickets vor Ort oder online; Mitfahrten am Parcours je nach Wetterlage und Ticketkontingent vor Ort zubuchbar.",
+      "parking_info": "Großer, kostenloser Besucherparkplatz direkt vor dem Museumseingang.",
+      "booking_info": "Tickets an der Tageskasse oder online; Mitfahrten werden vor Ort im Foyer reserviert.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 9.0,
-          "reason": "Fahrzeuge zum Anfassen und Action-Faktor fesseln alle Altersstufen."
+          "score": 9.5,
+          "reason": "Hoher Aufforderungscharakter, Tretfahrzeuge und Klettermöglichkeiten sprechen 4- bis 9-Jährige voll an."
         },
         "experience_value": {
-          "score": 9.5,
-          "reason": "Kombination aus Museum und echtem Geländeparcours ist einzigartig."
+          "score": 9.7,
+          "reason": "Die Mitfahrt auf dem Außenparcours ist ein unvergessliches Familienerlebnis."
         },
         "weather_suitability": {
-          "score": 8.0,
-          "reason": "Ausstellung komplett indoor; Parcours findet draußen statt (bei starkem Eis ggf. angepasst)."
+          "score": 9.0,
+          "reason": "Große, geheizte Ausstellungshalle mit Werkstatt; der Außenparcours wird in geschlossenen Unimogs gefahren."
         },
         "relaxation_parents": {
-          "score": 8.5,
-          "reason": "Übersichtliche Halle mit Café-Blick und kostenlosem Parken."
+          "score": 8.8,
+          "reason": "Übersichtliche Halle, Café mit Blick auf die Spielbereiche und entspanntes Personal."
         },
         "travel_parking": {
           "score": 9.5,
-          "reason": "Nur 25 Min. ab Bühl über die B3/B462, Parkplatz direkt vor der Tür."
+          "reason": "Schnell über B500 / B462 erreichbar, großzügiger Gratis-Parkplatz direkt am Haus."
         },
         "infrastructure_food": {
-          "score": 8.5,
-          "reason": "Museumsbistro mit warmen Speisen, Kuchen und Kinderstühlen."
+          "score": 8.8,
+          "reason": "Museumsrestaurant mit kinderfreundlichen Gerichten, Hochstühlen und sauberen Wickelmöglichkeiten."
         },
         "language_accessibility": {
-          "score": 10.0,
-          "reason": "Deutschsprachig, alles sehr anschaulich."
+          "score": 9.8,
+          "reason": "Zweisprachige Beschriftung (DE/FR), Audioangebote und deutschsprachige Betreuung."
         }
       },
       "pros": [
-        "Kostenloses Parken direkt vor der Tür",
-        "Echte Fahrzeug-Mitfahrt auf dem Parcours",
-        "Kinder dürfen in viele Kabinen einsteigen"
+        "Spektakuläre Mitfahrt auf dem Offroad-Parcours",
+        "Kreative Mitmachwerkstatt für Kinder inklusive",
+        "Kostenloses Parken direkt am Gebäude"
       ],
       "tips_and_watchouts": [
-        "Warme Jacke für die kurze Fahrt auf dem Außenparcours mitnehmen",
-        "Vorab auf der Website prüfen, ob die Parcours-Zeiten im Winterbetrieb angepasst sind"
+        "Mitfahrttickets direkt bei Ankunft an der Kasse buchen, da die Slots am Wochenende begehrt sind",
+        "Feste Schuhe für den Außenbereich empfohlen"
       ],
       "tags": [
         "Technik",
-        "Fahrzeuge",
-        "Action",
         "Unimog",
-        "Gaggenau"
+        "Mitfahrt",
+        "Murgtal",
+        "Werkstatt",
+        "Action"
       ],
       "sources": [
         {
@@ -593,93 +502,286 @@
           "url": "https://www.unimog-museum.com/"
         }
       ],
-      "price_info": "Familienkarte ca. 20 EUR (Eintritt); Außenparcours-Mitfahrt gegen Aufpreis vor Ort."
+      "price_info": "Familienkarte ca. 16,00 €. Mitfahrt Parcours ca. 7,00 € pro Person."
     },
     {
-      "id": "nationalparkzentrum-ruhestein-2026-12-12",
-      "title": "Nationalparkzentrum Ruhestein: Winterwald & Ausstellung",
-      "subtitle": "Moderne Erlebnisausstellung im Herzen des Nordschwarzwalds plus kurze Winterrunde",
-      "short_pin_label": "Ruhestein Nordschwarzwald",
-      "category": "nature",
-      "weather_type": "mixed",
+      "id": "marotte-karlsruhe-morgen-findus-2026-12-20",
+      "title": "Morgen, Findus, wird's was geben – marotte Figurentheater",
+      "subtitle": "Pettersson und Findus bereiten das schönste Weihnachtsfest vor",
+      "short_pin_label": "Figurentheater Karlsruhe",
+      "category": "theater",
+      "weather_type": "indoor",
       "country": "DE",
       "language_badge": null,
-      "region": "Nordschwarzwald",
-      "city": "Seebach (Ruhestein) ",
-      "venue_name": "Nationalparkzentrum Ruhestein",
-      "address": "Ruhestein 2, 77889 Seebach",
+      "region": "Karlsruhe & Umgebung",
+      "city": "Karlsruhe",
+      "venue_name": "marotte Figurentheater",
+      "address": "Kaiserallee 11, 76133 Karlsruhe",
       "coordinates": {
-        "lat": 48.5612,
-        "lon": 8.2211
+        "lat": 49.0118,
+        "lon": 8.3758
       },
-      "drive_minutes_from_buehl": 32,
-      "distance_km_from_buehl": 25,
+      "drive_minutes_from_buehl": 35,
+      "distance_km_from_buehl": 48,
       "days": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-20"
       ],
-      "date_display": "Fr, 11.12. – So, 13.12.2026 · 10:00–17:00 Uhr",
-      "duration_display": "2–4 Stunden",
-      "family_score": 8.9,
-      "summary": "Auf über 1.000 Metern Höhe erleben Familien eine preisgekrönte interaktive Naturausstellung – und je nach Wetterlage direkt draußen ersten Schnee auf dem Holzsteg.",
-      "detailed_description": "Das Nationalparkzentrum am Ruhestein verbindet eindrucksvolle Schwarzwaldarchitektur mit einer kindgerechten Ausstellung über wilde Wälder, Tiere im Winter und Totholzbewohner. Besonders faszinierend sind der gläserne Skywalk zwischen den Baumwipfeln und das Naturkino. Wenn Mitte Dezember bereits Schnee liegt, lässt sich der Museumsbesuch perfekt mit einer kleinen Schneeballschlacht oder einer kurzen Winterwanderung kombinieren; bei Schmuddelwetter bleibt man gemütlich im warmen Haus.",
+      "date_display": "So, 20.12.2026 · 11:00 Uhr & 15:00 Uhr",
+      "duration_display": "ca. 50 Minuten",
+      "family_score": 9.3,
+      "summary": "Liebevolles, herzerwärmendes Puppenspiel nach Sven Nordqvist – der ideale Theatergenuss am 4. Advent.",
+      "detailed_description": "Der Kater Findus wünscht sich so sehnlichst, dass der Weihnachtsmann kommt! Und damit er nicht enttäuscht wird, baut der alte Pettersson heimlich in seiner Werkstatt an einer mechanischen Weihnachtsmann-Maschine. Doch ob am Heiligabend wirklich alles nach Plan läuft? Das renommierte marotte Figurentheater inszeniert den beliebten Klassiker mit zauberhaften Figuren, Schabernack und Live-Musik.",
       "age_suitability": {
         "min": 4,
         "max": 9,
         "label": "4–9 Jahre",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Fühlstationen, Tierpräparate und der Ausblick begeistern Vorschulkinder.",
-        "notes_6_9": "Digitale Entdeckerstationen und das Thema Nationalpark-Wildnis sprechen Schulkinder an."
+        "notes_4_5": "Figuren auf Augenhöhe, vertraute Buchcharaktere und kindgerechte Spieldauer ohne Längen.",
+        "notes_6_9": "Feinsinniger Humor, Petterssons witzige Erfindungen und liebevolle Details faszinieren auch Grundschulkinder."
       },
-      "parking_info": "Große Parkplätze direkt am Ruhesteinpass (gebührenpflichtig).",
-      "booking_info": "Tickets für die Ausstellung direkt an der Infotheke vor Ort; spezielle Winterführungen laut Veranstaltungskalender buchbar.",
+      "parking_info": "Parkmöglichkeiten entlang der Kaiserallee oder Parkhaus Gutenbergplatz (ca. 6 Min. Fußweg).",
+      "booking_info": "Frühzeitige Online-Ticketreservierung dringend empfohlen, Vorstellungen vor Weihnachten sind meist ausgebucht.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 9.0,
-          "reason": "Sehr interaktive Ausstellung mit vielen Elementen auf Kinderaugenhöhe."
+          "score": 9.8,
+          "reason": "Exakt auf Kinder im Alter von 4 bis 8 Jahren zugeschnittene Dramaturgie und Spieldauer."
         },
         "experience_value": {
-          "score": 9.5,
-          "reason": "Kombination aus moderner Ausstellung, Skywalk und Schwarzwald-Winterluft."
+          "score": 9.6,
+          "reason": "Erstklassiges Puppenspieltheater mit großer Herzenswärme und Kultfaktor."
         },
         "weather_suitability": {
-          "score": 8.5,
-          "reason": "Drinnen warm und trocken, draußen echtes Gebirgsklima."
+          "score": 10.0,
+          "reason": "Gemütlicher Theatersaal, komplett witterungsunabhängig."
         },
         "relaxation_parents": {
-          "score": 8.5,
-          "reason": "Entschleunigende Naturumgebung fernab des Adventsrummels."
+          "score": 9.2,
+          "reason": "Stressfreier Theaterbesuch, gebannte Kinderaugen, nettes Theatercafé vor Beginn."
         },
         "travel_parking": {
           "score": 8.0,
-          "reason": "32 Min. über die Schwarzwaldhochstraße; im Dezember Winterreifen Pflicht."
+          "reason": "Rund 35 Min. über die A5 von Bühl; Parkplatzsuche im Weststadt-Wohngebiet erfordert ein paar Minuten."
         },
         "infrastructure_food": {
           "score": 8.5,
-          "reason": "Bistro mit Panoramablick, Wickelraum und guten Sanitäranlagen."
+          "reason": "Kleines Theaterfoyer mit Brezeln, Saft, Kaffee und kinderfreundlichen WCs."
         },
         "language_accessibility": {
-          "score": 10.0,
-          "reason": "Deutschsprachig, stark visuell gestaltet."
+          "score": 9.5,
+          "reason": "Gesprochenes Deutsch, aber durch Mimik, Figuren und Bewegung leicht verständlich."
         }
       },
       "pros": [
-        "Hohe Wahrscheinlichkeit für winterliche Atmosphäre auf über 900 m",
-        "Interaktive Ausstellung mit Skywalk",
-        "Ruhiger Gegenpol zu vollen Einkaufsstädten"
+        "Kultgeschichte für Kinder liebevoll live inszeniert",
+        "Ideale Spieldauer ohne Überforderung für Kindergartenkinder",
+        "Sehr intime Theateratmosphäre mit bester Sicht von allen Plätzen"
       ],
       "tips_and_watchouts": [
-        "Winterausrüstung für Auto und Kinder (Schneeanzug, Handschuhe, Schlitten für den Hang nebenan) einpacken",
-        "Öffnungszeiten und eventuelle Sonderführungen vorab im Kalender prüfen"
+        "Karten unbedingt einige Wochen im Voraus über die Website reservieren",
+        "Sitzerhöhungen für kleinere Kinder sind im Foyer vorhanden"
       ],
       "tags": [
-        "Natur",
-        "Schwarzwald",
+        "Figurentheater",
+        "Pettersson und Findus",
+        "Puppenspiel",
+        "Karlsruhe",
+        "Weihnachten"
+      ],
+      "sources": [
+        {
+          "name": "marotte Figurentheater Karlsruhe",
+          "url": "https://www.marotte-figurentheater.de/spielplan/"
+        },
+        {
+          "name": "Karlsruher Kind – Familienmagazin & Terminkalender",
+          "url": "https://www.karlsruher-kind.de/"
+        }
+      ],
+      "price_info": "Kinder ca. 7,50 €, Erwachsene ca. 10,00 €."
+    },
+    {
+      "id": "planet-ka-karlsruhe-weihnachtsstern-2026-12-20",
+      "title": "Das Geheimnis des Weihnachtssterns – PLANET KA",
+      "subtitle": "Kuppelshow über Kometen, Sterne und Planeten im Planetarium Karlsruhe",
+      "short_pin_label": "Planetarium Karlsruhe",
+      "category": "museum",
+      "weather_type": "indoor",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Karlsruhe",
+      "city": "Karlsruhe",
+      "venue_name": "Planetarium Karlsruhe (PLANET KA)",
+      "address": "Kaiserallee 11 (in der Kuppel der ehem. Reithalle), 76133 Karlsruhe",
+      "coordinates": {
+        "lat": 49.0116,
+        "lon": 8.3755
+      },
+      "drive_minutes_from_buehl": 35,
+      "distance_km_from_buehl": 48,
+      "days": [
+        "2026-12-20"
+      ],
+      "date_display": "So, 20.12.2026 · 14:00 Uhr & 15:30 Uhr",
+      "duration_display": "ca. 50 Minuten",
+      "family_score": 9.2,
+      "summary": "Zurücklehnen in bequemen Sesseln und an die 360-Grad-Kuppel schauen: Was leuchtete vor 2000 Jahren über Bethlehem?",
+      "detailed_description": "Das Planetarium Karlsruhe nimmt Familien mit auf eine astronomische Zeitreise. War der berühmte Weihnachtsstern eine Supernova, ein Komet oder eine seltene Begegnung von Jupiter und Saturn? Die kindgerecht aufbereitete Fulldome-Vorführung verknüpft biblische Geschichte mit modernem Weltraumwissen. Anschließend zeigt der Astronom den aktuellen Karlsruher Wintersternenhimmel mit den Sternbildern Orion und Großer Bär.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "5–9 Jahre",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Das faszinierende Sternenmeer an der Decke erzeugt ein magisches Schau-Erlebnis ohne laute Reize.",
+        "notes_6_9": "Grundschulkinder verstehen die Zusammenhänge von Planetenbahnen und Kometen bereits erstaunlich gut."
+      },
+      "parking_info": "Parkmöglichkeiten am Gutenbergplatz oder Parkhaus Stephansplatz (ÖPNV-Halt Lessingstraße direkt vor der Tür).",
+      "booking_info": "Online-Reservierung über die Website von PLANET KA dringend empfohlen, da der Kuppelsaal nur begrenzte Plätze bietet.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.1,
+          "reason": "Spannende 50 Minuten ohne Reizüberflutung, perfekt für Vorschul- und Grundschulkinder."
+        },
+        "experience_value": {
+          "score": 9.3,
+          "reason": "Beeindruckende 360-Grad-Projektion des Sternenhimmels am 4. Adventssonntag."
+        },
+        "weather_suitability": {
+          "score": 10.0,
+          "reason": "Komfortabler, geheizter Planetariumssaal – ideale Zuflucht vor Winterkälte."
+        },
+        "relaxation_parents": {
+          "score": 9.5,
+          "reason": "Sehr entspanntes Sitzen in bequemen Kippsesseln; Eltern können sich mit den Kindern zurücklehnen."
+        },
+        "travel_parking": {
+          "score": 8.3,
+          "reason": "Über A5 ca. 35 Minuten; Straßenbahn hält direkt vor dem Kulturzentrum, Parken im Quartier."
+        },
+        "infrastructure_food": {
+          "score": 8.4,
+          "reason": "Café im Kulturzentrum vor Ort, Bäckereien und Gastronomie in der Kaiserallee."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Sehr verständliche deutsche Moderation und Sprecherstimme."
+        }
+      },
+      "pros": [
+        "Wunderschöne Verbindung von Weihnachtsgeschichte und Naturwissenschaft",
+        "Bequeme Kinosessel mit freiem Blick auf die Kuppel",
+        "Direkt neben dem marotte Figurentheater im selben Areal gelegen"
+      ],
+      "tips_and_watchouts": [
+        "Pünktlich sein: Nach Vorstellungsbeginn ist kein Einlass in die abgedunkelte Kuppel mehr möglich",
+        "Lässt sich bei Bedarf mit dem marotte Figurentheater im gleichen Gebäudekomplex kombinieren"
+      ],
+      "tags": [
+        "Planetarium",
+        "Sterne",
+        "Astronomie",
+        "Karlsruhe",
+        "Weihnachten",
+        "Wissenschaft"
+      ],
+      "sources": [
+        {
+          "name": "PLANET KA – Planetarium Karlsruhe",
+          "url": "https://www.planet-ka.de/programm/"
+        },
+        {
+          "name": "Karlsruher Kind – Familienmagazin & Terminkalender",
+          "url": "https://www.karlsruher-kind.de/"
+        }
+      ],
+      "price_info": "Kinder ca. 4,50 €, Erwachsene ca. 7,00 €."
+    },
+    {
+      "id": "nationalpark-ruhestein-wintertiere-2026-12-20",
+      "title": "Tierspuren im Schnee & Wipfelbrücke im Nationalparkzentrum Ruhestein",
+      "subtitle": "Spannende Spurensuche im Winterwald und Entdeckerpfad über den Baumkronen",
+      "short_pin_label": "Nationalpark Ruhestein",
+      "category": "nature",
+      "weather_type": "mixed",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Nordschwarzwald",
+      "city": "Seebach",
+      "venue_name": "Nationalparkzentrum Ruhestein",
+      "address": "Schwarzwaldhochstraße 2, 77889 Seebach",
+      "coordinates": {
+        "lat": 48.5606,
+        "lon": 8.2215
+      },
+      "drive_minutes_from_buehl": 25,
+      "distance_km_from_buehl": 22,
+      "days": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "date_display": "Sa, 19.12. & So, 20.12.2026 · 10:00–17:00 Uhr (Familienführung Sa & So je 11:30 Uhr)",
+      "duration_display": "2,5–4 Stunden",
+      "family_score": 9.1,
+      "summary": "Auf der Schwarzwaldhochstraße den Winter entdecken: Wie überleben Hirsch, Luchs und Kreuzotter die Kälte?",
+      "detailed_description": "Das moderne Nationalparkzentrum am Ruhestein begeistert mit seiner spektakulären Architektur und der interaktiven Dauerausstellung. Familien begeben sich auf eine Forschungsreise durch den wilden Bergwald. Bei der einstündigen Winter-Familienführung erkunden Kinder draußen Tierspuren im Schnee und erfahren, wie sich Wildtiere im Nationalpark an Schnee und Frost anpassen. Danach lockt der Skywalk-Brückensteg mit Panoramablick.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Haptische Tierfell-Stationen, Vogelstimmen-Boxen und eine begehbare Höhle in der Ausstellung.",
+        "notes_6_9": "Interaktive Forscher-Tablets, Tierspuren-Gipsabdrücke und die luftige Baumwipfelbrücke."
+      },
+      "parking_info": "Großer Besucherparkplatz Ruhestein direkt gegenüber (Parkticket am Automaten lösen).",
+      "booking_info": "Ausstellungseintritt vor Ort; für die Familienführung wird eine telefonische oder Online-Voranmeldung empfohlen.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.0,
+          "reason": "Hoher Erlebnisfaktor, anschauliche Naturvermittlung ohne trockene Theorie."
+        },
+        "experience_value": {
+          "score": 9.5,
+          "reason": "Kombination aus spektakulärer Architektur, Wildnisgefühl und Schneelandschaft im Nordschwarzwald."
+        },
+        "weather_suitability": {
+          "score": 8.8,
+          "reason": "Warme, moderne Ausstellungshalle federt schlechtes Wetter ab; draußen oft echte Winterlandschaft."
+        },
+        "relaxation_parents": {
+          "score": 8.7,
+          "reason": "Frische Bergluft, entspannte Wege, schönes Café mit Panoramafenstern ins Tal."
+        },
+        "travel_parking": {
+          "score": 9.0,
+          "reason": "Bequem über die Bühlertalstraße (L83) zur Schwarzwaldhochstraße in ca. 25 Minuten."
+        },
+        "infrastructure_food": {
+          "score": 9.0,
+          "reason": "Bistro mit regionalen Snacks, warmen Suppen, Heißgetränken und barrierefreien Familien-WCs."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Perfekt zweisprachig (DE/FR) aufbereitet, Führungen auf Deutsch."
+        }
+      },
+      "pros": [
+        "Hohe Schneewahrscheinlichkeit auf rund 900 Metern Höhe",
+        "Moderne Erlebnisausstellung mit faszinierenden Licht- und Soundräumen",
+        "Sehr kurze Fahrzeit von Bühl aus direkt in die Berge"
+      ],
+      "tips_and_watchouts": [
+        "Schneeanzug, wasserfeste Winterstiefel und Schlitten ins Auto packen – Rodeln am Ruhestein-Hang möglich",
+        "Auf Winterreifen achten bei der Auffahrt zur Schwarzwaldhochstraße"
+      ],
+      "tags": [
         "Nationalpark",
-        "Winter",
-        "Ausstellung"
+        "Natur",
+        "Schnee",
+        "Schwarzwaldhochstraße",
+        "Spurensuche",
+        "Ruhestein"
       ],
       "sources": [
         {
@@ -687,186 +789,92 @@
           "url": "https://www.nationalpark-schwarzwald.de/de/erleben/veranstaltungskalender"
         }
       ],
-      "price_info": "Ausstellung Erwachsene ca. 8 EUR, Kinder ermäßigt/Familienkarte ca. 16 EUR; Außengelände frei."
+      "price_info": "Ausstellung Familienkarte 18,00 €. Kinder unter 6 Jahren kostenfrei."
     },
     {
-      "id": "zkm-karlsruhe-familienprogramm-2026-12-12",
-      "title": "ZKM Karlsruhe: Interaktive Spielwelten & Medienkunst für Kids",
-      "subtitle": "Mitmach-Ausstellungen, Lichtkunst und offene Familienwerkstatt im ZKM",
-      "short_pin_label": "ZKM Mitmachwelten",
-      "category": "creative",
-      "weather_type": "indoor",
-      "country": "DE",
-      "language_badge": null,
-      "region": "Karlsruhe",
-      "city": "Karlsruhe",
-      "venue_name": "ZKM | Zentrum für Kunst und Medien",
-      "address": "Lorenzstraße 19, 76135 Karlsruhe",
-      "coordinates": {
-        "lat": 49.0014,
-        "lon": 8.3837
-      },
-      "drive_minutes_from_buehl": 40,
-      "distance_km_from_buehl": 44,
-      "days": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "date_display": "Fr, 11.12. – So, 13.12.2026 · 10:00–18:00 Uhr",
-      "duration_display": "2–3,5 Stunden",
-      "family_score": 8.9,
-      "summary": "Kunst zum Ausprobieren, leuchtende Installationen und digitale Spielstationen machen das ZKM zu einem spannenden Abenteuerplatz für Kinder.",
-      "detailed_description": "Im Gegensatz zu klassischen Museen wird im ZKM Karlsruhe ausdrücklich mitgemacht: Kinder reagieren auf interaktive Projektionen, steuern Klang- und Lichtobjekte oder testen in den beliebten Spiel- und Medienbereichen kreative Ideen aus. An den Wochenenden bietet das ZKM zudem regelmäßig offene Workshops und Familienführungen an, bei denen gebastelt, getüftelt und experimentiert werden darf.",
-      "age_suitability": {
-        "min": 4,
-        "max": 9,
-        "label": "4–9 Jahre (besonders toll ab 6 Jahren, für 4–5-Jährige Licht- und Klangräume) ",
-        "ideal_for_4_5": true,
-        "ideal_for_6_9": true,
-        "notes_4_5": "Bewegungssensoren, Projektionen und bunte Lichtinstallationen laden zum Staunen ein.",
-        "notes_6_9": "Medienstationen, Retro-Spiele und Kreativ-Workshops bieten echten Tiefgang."
-      },
-      "parking_info": "Parkgarage ZKM direkt unter dem Gebäude (Einfahrt Südendstraße).",
-      "booking_info": "Tagestickets an der Kasse oder online; für spezielle Wochenend-Workshops empfiehlt sich eine Voranmeldung im Veranstaltungskalender.",
-      "criteria_ratings": {
-        "age_fit": {
-          "score": 8.5,
-          "reason": "Interaktive Exponate sprechen Schulkinder sehr stark an, Jüngere lieben die Licht-Effekte."
-        },
-        "experience_value": {
-          "score": 9.0,
-          "reason": "Weltweit einzigartiges Medienmuseum mit hohem Staun-Faktor."
-        },
-        "weather_suitability": {
-          "score": 10.0,
-          "reason": "Riesige Indoor-Hallen, komplett wetterunabhängig."
-        },
-        "relaxation_parents": {
-          "score": 8.5,
-          "reason": "Viel Platz zum Bewegen ohne Angst, etwas kaputt zu machen."
-        },
-        "travel_parking": {
-          "score": 8.5,
-          "reason": "40 Min. ab Bühl über die A5, eigenes Parkhaus direkt im Gebäude."
-        },
-        "infrastructure_food": {
-          "score": 8.5,
-          "reason": "Großes Museumscafé (mint), viel Platz für Kinderwagen, gute Toiletten."
-        },
-        "language_accessibility": {
-          "score": 9.5,
-          "reason": "Deutsch/Englisch, überwiegend intuitiv erlebbar."
-        }
-      },
-      "pros": [
-        "Eigene Tiefgarage direkt unter dem Museum",
-        "Viel Raum für Bewegung und Staunen",
-        "Oft offene Familien-Mitmachangebote am Wochenende"
-      ],
-      "tips_and_watchouts": [
-        "Freitags ab 14:00 Uhr ist der Eintritt ins ZKM regulär frei (auf der Website verifizieren) ",
-        "Vorab im ZKM-Kalender die genauen Zeiten der Kinder-Workshops checken"
-      ],
-      "tags": [
-        "Kunst",
-        "Medien",
-        "Mitmachen",
-        "Karlsruhe",
-        "Indoor"
-      ],
-      "sources": [
-        {
-          "name": "ZKM Karlsruhe & Junge Kunsthalle – Familienprogramm",
-          "url": "https://zkm.de/de/veranstaltungen"
-        }
-      ],
-      "price_info": "Erwachsene ca. 8–10 EUR, Kinder bis 18 Jahre oft frei oder stark ermäßigt; Familienkarte verfügbar."
-    },
-    {
-      "id": "buehler-adventsmarkt-buergerhaus-2026-12-11",
-      "title": "Bühler Adventszauber & Familienprogramm",
-      "subtitle": "Weihnachtlicher Treffpunkt mitten in Bühl mit Kinderkarussell und Märchenstunden",
-      "short_pin_label": "Adventszauber Bühl",
+      "id": "buehler-adventsmarkt-eisbahn-2026-12-18",
+      "title": "Bühler Adventsmarkt & Wintertraum mit Kinder-Eislauf",
+      "subtitle": "Stimmungsvoller Weihnachtszauber, Stockbrot und Eislaufen direkt vor der Haustür",
+      "short_pin_label": "Adventsmarkt Bühl",
       "category": "market",
       "weather_type": "outdoor",
       "country": "DE",
       "language_badge": null,
-      "region": "Bühl (77815) / Ortenau",
+      "region": "Bühl (77815)",
       "city": "Bühl",
-      "venue_name": "Kirchplatz & Bürgerhaus Neuer Markt",
-      "address": "Kirch- und Marktplatz / Europaplatz, 77815 Bühl",
+      "venue_name": "Kirch- und Marktplatz Bühl",
+      "address": "Marktplatz 1, 77815 Bühl",
       "coordinates": {
-        "lat": 48.6968,
-        "lon": 8.1355
+        "lat": 48.6957,
+        "lon": 8.1348
       },
-      "drive_minutes_from_buehl": 5,
+      "drive_minutes_from_buehl": 2,
       "distance_km_from_buehl": 1,
       "days": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
       ],
-      "date_display": "Fr, 11.12. – So, 13.12.2026 · 11:00–20:00 Uhr",
+      "date_display": "Fr, 18.12. bis So, 20.12.2026 · Fr 14:00–20:00 Uhr, Sa/So 11:00–20:00 Uhr",
       "duration_display": "1,5–3 Stunden",
-      "family_score": 8.3,
-      "summary": "Kurze Wege direkt vor der Haustür: Beim Bühler Adventszauber rund um die Kirche und das Bürgerhaus erwarten Kinder Karussellfahrten, Lichterglanz, Bastelangebote und vorweihnachtliche Geschichten.",
-      "detailed_description": "Am dritten Adventswochenende verwandelt sich die Bühler Innenstadt in eine familienfreundliche Winterwelt ohne Großstadtgedränge. Zwischen den liebevoll geschmückten Holzhütten finden Familien altersgerechte Mitmachstationen, ein nostalgisches Kinderkarussell sowie wechselnde Programmpunkte im und am Bürgerhaus Neuer Markt. Da alles kompakt liegt, können auch jüngere Kinder entspannt zu Fuß erkunden.",
+      "family_score": 8.8,
+      "summary": "Heimspiel für Bühler Familien: Glühpunsch, Kinderkarussell, Stockbrot am Lagerfeuer und die beliebte Kunsteisbahn mitten auf dem Marktplatz.",
+      "detailed_description": "Am 4. Adventswochenende lockt der Bühler Adventsmarkt Familien mit einer gemütlichen, überschaubaren Atmosphäre. Kinder können auf der Eisbahn mit Zwergen-Laufhilfen ihre ersten Runden drehen, während auf der Bühne Kinderchöre auftreten. Am Lagerfeuer wird Stockbrot gebacken und eine Märchenerzählerin liest samstags und sonntags winterliche Geschichten im gemütlichen Holzhäuschen vor.",
       "age_suitability": {
         "min": 4,
         "max": 9,
         "label": "4–9 Jahre",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Überschaubares Gelände, Karussell und Kinderpunsch ideal für Kindergartenkinder.",
-        "notes_6_9": "Bastelaktionen, Bühnenprogramm und kleine Leckereien sorgen für Abwechslung."
+        "notes_4_5": "Kompaktes Gelände ohne Gedränge, klassisches Kinderkarussell und Pinguin-Gleithilfen auf der Schlittschuhbahn.",
+        "notes_6_9": "Selbstständiges Eislaufen, Stockbrotbacken und Weihnachtsrallye über den Platz."
       },
-      "parking_info": "Parkhaus Johannesplatz oder Parkplätze rund um das Bürgerhaus Neuer Markt (fußläufig in 2 Minuten erreichbar).",
-      "booking_info": "Eintritt frei, keine Anmeldung nötig; einzelne Bastelaktionen oder Karussellfahrten vor Ort zahlbar.",
+      "parking_info": "Tiefgarage Sparkasse Bühl oder Parkplatz Johannesplatz (3 Min. Fußweg).",
+      "booking_info": "Keine Anmeldung erforderlich, Eintritt Markt frei; Ausleihgebühr für Schlittschuhe vor Ort.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 8.5,
-          "reason": "Kinderkarussell, übersichtliche Wege und Familienprogramm passen sehr gut für 4–9 Jahre."
+          "score": 9.2,
+          "reason": "Perfekt abgestimmt auf Kindergarten- und Grundschulkinder mit Karussell, Eisbahn und Märchenlesungen."
         },
         "experience_value": {
-          "score": 8.0,
-          "reason": "Stimmungsvolles regionales Adventsangebot ohne überlaufene Touristenströme."
+          "score": 8.5,
+          "reason": "Warme Adventsstimmung, duftende Leckereien und Bewegung auf dem Eis."
         },
         "weather_suitability": {
-          "score": 6.5,
-          "reason": "Hauptsächlich unter freiem Himmel, bei Kälte oder Nieselregen bieten Bürgerhaus und Cafés kurze Aufwärmpausen."
+          "score": 7.0,
+          "reason": "Reine Open-Air-Veranstaltung, bei trockenem Winterwetter ideal, bei Regen gibt es nur wenige Unterstände."
         },
         "relaxation_parents": {
-          "score": 8.5,
-          "reason": "Sehr entspannt durch kurze Anreise und überschaubare Fläche."
+          "score": 9.0,
+          "reason": "Heimvorteil ohne lange Fahrtwege; übersichtliches Gelände erleichtert das Beaufsichtigen."
         },
         "travel_parking": {
-          "score": 9.5,
-          "reason": "Direkt in Bühl gelegen, maximale Flexibilität bei An- und Abreise."
+          "score": 9.8,
+          "reason": "Direkt im Zentrum von Bühl, fußläufig erreichbar oder unkompliziert per Parkhaus."
         },
         "infrastructure_food": {
-          "score": 8.5,
-          "reason": "Kindertaugliche Snacks, Waffeln, Flammkuchen und nahegelegene Toiletten im Bürgerhaus."
+          "score": 9.0,
+          "reason": "Vielfältige Verpflegung: Crêpes, Waffeln, Kinderpunsch, Würstchen und saubere Toiletten im Rathaus."
         },
         "language_accessibility": {
           "score": 10.0,
-          "reason": "Komplett deutschsprachig und heimatnah."
+          "reason": "Vollständig barrierefreie deutsche Moderation und Beschilderung vor Ort."
         }
       },
       "pros": [
-        "Minimale Anfahrtszeit von wenigen Minuten",
-        "Übersichtlich und stressfrei auch mit Kindergartenkindern",
-        "Gute Kombination aus Marktständen und Aufwärmmöglichkeiten"
+        "Extrem kurze Anreise für Familien aus 77815 Bühl",
+        "Eislaufspaß mit kinderfreundlichen Eislaufhilfen",
+        "Entspannte, familiäre Stimmung ohne Großstadttrubel"
       ],
       "tips_and_watchouts": [
-        "Warme, wasserfeste Schuhe anziehen",
-        "Am späten Nachmittag bei Beleuchtung besonders stimmungsvoll, mittags ruhiger"
+        "Eigene Schlittschuhe und Helme mitbringen spart Wartezeit beim Verleih",
+        "Warme Handschuhe sind auf der Eisbahn Pflicht"
       ],
       "tags": [
         "Weihnachtsmarkt",
-        "Advent",
+        "Schlittschuhlaufen",
         "Bühl",
-        "Familienprogramm",
+        "Adventswochenende",
         "Kinderkarussell"
       ],
       "sources": [
@@ -879,105 +887,101 @@
           "url": "https://www.buehl-buehlertal-ottersweier.de/"
         }
       ],
-      "price_info": "Eintritt frei; Karussell und Verpflegung zu familienfreundlichen Marktpreisen."
+      "price_info": "Markteintritt frei. Eislaufbahn ca. 3,50 € für Kinder, Schlittschuhverleih 3,00 €."
     },
     {
-      "id": "weihnachtsmarkt-haguenau-elsass-2026-12-12",
-      "title": "Weihnachtsmarkt Haguenau: Elsässischer Zauber & Krippenpfad",
-      "subtitle": "Familienfreundlicher Marché de Noël mit Kinderkarussell und festlicher Deko ohne Straßburg-Trubel",
-      "short_pin_label": "Weihnachtsmarkt Haguenau",
-      "category": "market",
+      "id": "infozentrum-kaltenbronn-wintermoor-fackeln-2026-12-19",
+      "title": "Advents-Fackelwanderung & Moor-Geheimnisse am Kaltenbronn",
+      "subtitle": "Im Schein der Fackeln und Laternen durch das stille winterliche Hochmoor",
+      "short_pin_label": "Kaltenbronn Fackelwanderung",
+      "category": "nature",
       "weather_type": "outdoor",
-      "country": "FR",
-      "language_badge": "Elsass (FR, teils DE) ",
-      "region": "Nord-Elsass",
-      "city": "Haguenau",
-      "venue_name": "Innenstadt Haguenau (Place d'Armes & Cours de la Décapole) ",
-      "address": "Place d'Armes, 67500 Haguenau, Frankreich",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Nordschwarzwald",
+      "city": "Gernsbach-Kaltenbronn",
+      "venue_name": "Infozentrum Kaltenbronn",
+      "address": "Kaltenbronn 600, 76593 Gernsbach",
       "coordinates": {
-        "lat": 48.8145,
-        "lon": 7.7897
+        "lat": 48.7073,
+        "lon": 8.4316
       },
-      "drive_minutes_from_buehl": 38,
-      "distance_km_from_buehl": 36,
+      "drive_minutes_from_buehl": 40,
+      "distance_km_from_buehl": 38,
       "days": [
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-19"
       ],
-      "date_display": "Fr, 11.12. – So, 13.12.2026 · ca. 10:00–19:00 Uhr",
-      "duration_display": "2–3 Stunden",
-      "family_score": 8.3,
-      "summary": "Nur eine knappe Dreiviertelstunde entfernt lockt Haguenau als Geheimtipp im Nord-Elsass mit glitzernder Dekoration, Kinderkarussells, Bretzels und einem historischen Krippenpfad.",
-      "detailed_description": "Wer elsässisches Weihnachtsflair sucht, ohne sich durch die überfüllten Gassen von Straßburg oder Colmar schieben zu müssen, ist in Haguenau genau richtig. Die charmante Altstadt schmückt sich im Dezember mit hunderten Lichtern, traditionellen Holzhütten und liebevoll gestalteten Krippen in Schaufenstern und Kirchen. Für Kinder gibt es Karussells, süße Crêpes, warme Waffeln und an den Adventswochenenden häufig Straßenanimationen oder kleine Bastelangebote.",
+      "date_display": "Sa, 19.12.2026 · 16:30–18:30 Uhr (Dämmerungswanderung)",
+      "duration_display": "ca. 2 Stunden",
+      "family_score": 8.7,
+      "summary": "Geheimnisvolles Winterabenteuer: Mit brennenden Wachsfackeln und Laternen durch das stille Hochmoor stapfen.",
+      "detailed_description": "Wenn die Dämmerung über dem winterlichen Nordschwarzwald hereinbricht, entfacht die Moor-Rangerin die Fackeln. Auf befestigten Holzbohlenwegen geht es rund um den winterlichen Wildsee. Kinder erfahren Sagen über die Moorhexen, lauschen den Geräuschen der Waldnacht und wärmen sich am Ende mit heißem Apfel-Zimt-Punsch am offenen Feuer vor dem Infozentrum.",
       "age_suitability": {
         "min": 4,
         "max": 9,
-        "label": "4–9 Jahre",
+        "label": "5–9 Jahre (ab 4 mit Ausdauer)",
         "ideal_for_4_5": true,
         "ideal_for_6_9": true,
-        "notes_4_5": "Autofreie Gassen, Karussells und funkelnde Figuren sind ideal zum Bummeln.",
-        "notes_6_9": "Krippen-Entdeckertour, elsässische Leckereien und kleine Souvenirs machen Spaß."
+        "notes_4_5": "Kinder im Vorschulalter sollten eigene LED-Laternen tragen; Fackeln werden von den Eltern gehalten.",
+        "notes_6_9": "Unter Aufsicht eigene Fackel tragen, knisternde Flammen und Schauergeschichten aus dem Moor faszinieren Grundschüler."
       },
-      "parking_info": "Parkhaus Vieille Île oder Parkplatz Quai des Pêcheurs in direkter Innenstadtnähe.",
-      "booking_info": "Freier Zugang, keine Buchung erforderlich.",
+      "parking_info": "Wanderparkplatz Kaltenbronn (F-Parkplatz) direkt beim Infozentrum.",
+      "booking_info": "Voranmeldung beim Infozentrum Kaltenbronn (per E-Mail oder Telefon) zwingend erforderlich, Teilnehmerzahl begrenzt.",
       "criteria_ratings": {
         "age_fit": {
-          "score": 8.5,
-          "reason": "Entspannte Wege, Karussells und viele visuelle Hingucker für Kinder."
+          "score": 8.8,
+          "reason": "Die Gehstrecke von ca. 3 km ist auch für Kinderfüße gut machbar."
         },
         "experience_value": {
-          "score": 9.0,
-          "reason": "Authentische elsässische Weihnachtsstimmung mit echtem Urlaubsgefühl."
+          "score": 9.6,
+          "reason": "Das Element Feuer in dunkler Winternatur sorgt für unvergleichliche Gänsehaut-Atmosphäre."
         },
         "weather_suitability": {
-          "score": 6.5,
-          "reason": "Outdoor-Markt, bei starkem Regen weniger angenehm, bei trockenem Winterwetter traumhaft."
+          "score": 7.5,
+          "reason": "Reine Outdoor-Aktivität; bei Schnee und Kälte magisch, bei starkem Regen entfällt die Tour."
         },
         "relaxation_parents": {
           "score": 8.5,
-          "reason": "Deutlich entspannter und familienfreundlicher als die großen Hotspots im Elsass."
+          "reason": "Rangerin führt die Gruppe; Eltern müssen bei Fackeln jedoch aufmerksam sein."
         },
         "travel_parking": {
-          "score": 8.5,
-          "reason": "Ca. 38 Min. ab Bühl über die Rheinbrücke Iffezheim/Beinheim und die D1063."
+          "score": 8.4,
+          "reason": "Fahrt über Murgtal/Gernsbach auf die Passhöhe Kaltenbronn dauert rund 40 Minuten ab Bühl."
         },
         "infrastructure_food": {
-          "score": 9.0,
-          "reason": "Crêpes, Flammkuchen, Brezeln, Cafés und Bäckereien überall in der Fußgängerzone."
+          "score": 8.2,
+          "reason": "Infozentrum bietet Toiletten und heißen Punsch nach der Tour; Gaststätte 'Schramberg' wenige Meter entfernt."
         },
         "language_accessibility": {
-          "score": 8.0,
-          "reason": "Im Nord-Elsass versteht man oft noch etwas Deutsch/Elsässisch, Bummel klappt auch ohne Französisch."
+          "score": 9.8,
+          "reason": "Deutsche Führung mit lebendig erzählten regionalen Legenden und Naturkunde."
         }
       },
       "pros": [
-        "Echtes Elsass-Gefühl ohne Menschenmassen",
-        "Kurze Anreise ab Bühl über Iffezheim",
-        "Tolle Kombination aus Markt, Beleuchtung und französischen Leckereien"
+        "Abenteuerliches Wintererlebnis mit echtem Fackelschein",
+        "Schneereiches Naturerlebnis fernab von Stadt und Trubel",
+        "Heißer Kinderpunsch am wärmenden Feuer zum Abschluss"
       ],
       "tips_and_watchouts": [
-        "Nachmittags ankommen, um das Einschalten der Weihnachtsbeleuchtung in der Dämmerung zu erleben",
-        "Bargeld für kleinere Stände und Karussells einstecken"
+        "Warm anziehen im Zwiebellook: Mütze, Skihandschuhe und schneefeste Stiefel sind Pflicht",
+        "Für jüngere Kinder (4-5 Jahre) eine eigene Laterne oder Stirnlampe mitnehmen",
+        "Nicht für reguläre Kinderwagen geeignet (Schnee/Bohlenwege), Trage nutzen"
       ],
       "tags": [
-        "Weihnachtsmarkt",
-        "Elsass",
-        "Haguenau",
-        "Familienausflug",
-        "Lichterglanz"
+        "Fackelwanderung",
+        "Natur",
+        "Kaltenbronn",
+        "Winterwald",
+        "Moor",
+        "Abenteuer"
       ],
       "sources": [
         {
-          "name": "Office de Tourisme Soufflenheim & Visit Haguenau",
-          "url": "https://www.visithaguenau.alsace/fr"
-        },
-        {
-          "name": "JDS.fr – Agenda Manifestations pour Enfants Alsace",
-          "url": "https://www.jds.fr/strasbourg/agenda/manifestations-pour-enfants/"
+          "name": "Infozentrum Kaltenbronn – Familien- & Naturführungen",
+          "url": "https://www.infozentrum-kaltenbronn.de/"
         }
       ],
-      "price_info": "Eintritt frei; Crêpes, Karussell und Snacks zu moderaten Preisen."
+      "price_info": "Erwachsene 8,00 €, Kinder 5,00 € (inkl. Fackel bzw. Laterne und Punsch)."
     }
   ]
 }
