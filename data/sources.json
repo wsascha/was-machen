@@ -8,14 +8,14 @@
       "max_drive_minutes": 60
     },
     "target_age_group": "4–9 Jahre (Kita & Grundschule)",
-    "weekend_start": "2026-12-18",
-    "weekend_end": "2026-12-20",
-    "weekend_label": "18.–20. Dezember 2026",
-    "last_updated": "2026-12-18T09:26:40Z",
-    "last_updated_display": "16. Dezember 2026, 17:54 Uhr",
+    "weekend_start": "2026-12-25",
+    "weekend_end": "2026-12-27",
+    "weekend_label": "25.–27. Dezember 2026",
+    "last_updated": "2026-12-21T14:35:38Z",
+    "last_updated_display": "21. Dezember 2026, 15:35 Uhr",
     "sources_checked_count": 48,
-    "total_events": 10,
-    "sources_with_events_count": 15
+    "total_events": 0,
+    "sources_with_events_count": 0
   },
   "source_types": {
     "family_portal": {
@@ -54,13 +54,8 @@
       "type_label": "Stadt- & Tourismus-Kalender",
       "type_icon": "🏙️",
       "description": "Offizieller Kalender der Stadt Bühl inkl. Kindertheater-Reihe im Bürgerhaus Neuer Markt.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "buehler-adventsmarkt-eisbahn-2026-12-18",
-          "title": "Bühler Adventsmarkt & Wintertraum mit Kinder-Eislauf"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "tourismus-buehl-buehlertal",
@@ -72,13 +67,8 @@
       "type_label": "Stadt- & Tourismus-Kalender",
       "type_icon": "🏙️",
       "description": "Regionale Feste, Märkte und Naturerlebnisse rund um Bühl, Bühlertal und Ottersweier (Toubiz-System).",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "buehler-adventsmarkt-eisbahn-2026-12-18",
-          "title": "Bühler Adventsmarkt & Wintertraum mit Kinder-Eislauf"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "spieleclub-achern",
@@ -103,13 +93,8 @@
       "type_label": "Wissenschaft, Technik & Planetarium",
       "type_icon": "🔬",
       "description": "Interaktives Kindermusikmuseum der Sigmund Kiener Stiftung mit Wochenend-Workshops & Führungen ab 5 Jahren.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "toccarion-baden-baden-klangwerkstatt-2026-12-19",
-          "title": "Klingende Weihnachtswelt im TOCCARION"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "baden-baden-events",
@@ -121,17 +106,8 @@
       "type_label": "Theater, Bühne & Konzerte",
       "type_icon": "🎭",
       "description": "Gastspiele, Figurentheater im Runden Saal des Kurhauses und saisonale Familien-Highlights.",
-      "events_count": 2,
-      "selected_events": [
-        {
-          "id": "toccarion-baden-baden-klangwerkstatt-2026-12-19",
-          "title": "Klingende Weihnachtswelt im TOCCARION"
-        },
-        {
-          "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-19",
-          "title": "Weihnachtsmärchen auf der großen Bühne: Peterchens Mondfahrt"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "theater-baden-baden",
@@ -143,13 +119,8 @@
       "type_label": "Theater, Bühne & Konzerte",
       "type_icon": "🎭",
       "description": "Kinder- und Familienstücke sowie Märcheninszenierungen am Goetheplatz und im TIK.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "theater-baden-baden-weihnachtsmaerchen-2026-12-19",
-          "title": "Weihnachtsmärchen auf der großen Bühne: Peterchens Mondfahrt"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "museum-frieder-burda",
@@ -174,13 +145,8 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Technik-Erlebnismuseum mit LEGO-Bautagen, Tüftel-Workshops und Mitfahrten auf dem Außenparcours.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "unimog-museum-winter-parcours-2026-12-19",
-          "title": "Winter-Werkstatt & Außenparcours im Unimog-Museum"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "klag-buehne-gaggenau",
@@ -218,13 +184,8 @@
       "type_label": "Natur, Tierpark & Freizeitpark",
       "type_icon": "🌲",
       "description": "Ranger-Touren, Walderlebnis und Ausstellung an der Schwarzwaldhochstraße (inkl. Revisions-Infos).",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "nationalpark-ruhestein-wintertiere-2026-12-20",
-          "title": "Tierspuren im Schnee & Wipfelbrücke im Nationalparkzentrum Ruhestein"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "kaltenbronn-infozentrum",
@@ -236,13 +197,8 @@
       "type_label": "Natur, Tierpark & Freizeitpark",
       "type_icon": "🌲",
       "description": "Naturpädagogische Familienprogramme rund um Hochmoor, Wildgehege und Auerhahn.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "infozentrum-kaltenbronn-wintermoor-fackeln-2026-12-19",
-          "title": "Advents-Fackelwanderung & Moor-Geheimnisse am Kaltenbronn"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "schloss-ettlingen",
@@ -267,17 +223,8 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Umfassendster tagesaktueller Familienkalender für Karlsruhe, Ettlingen, Bruchsal und die TechnologieRegion.",
-      "events_count": 2,
-      "selected_events": [
-        {
-          "id": "marotte-karlsruhe-morgen-findus-2026-12-20",
-          "title": "Morgen, Findus, wird's was geben – marotte Figurentheater"
-        },
-        {
-          "id": "planet-ka-karlsruhe-weihnachtsstern-2026-12-20",
-          "title": "Das Geheimnis des Weihnachtssterns – PLANET KA"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "kafami-karlsruhe",
@@ -289,13 +236,8 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Kostenlose Stadtteil-Events, Familienzentren, Bewegungsangebote und Fahrradparcours in Karlsruhe.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "smnk-karlsruhe-eiszeit-familientour-2026-12-19",
-          "title": "Dinos, Mammuts & Tiefsee: Familien-Expedition im Naturkundemuseum"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "marotte-figurentheater",
@@ -307,13 +249,8 @@
       "type_label": "Theater, Bühne & Konzerte",
       "type_icon": "🎭",
       "description": "Renommiertes Figurentheater mit fast täglichen Vorstellungen für Kinder ab 3, 4 und 6 Jahren.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "marotte-karlsruhe-morgen-findus-2026-12-20",
-          "title": "Morgen, Findus, wird's was geben – marotte Figurentheater"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "junges-staatstheater-ka",
@@ -351,13 +288,8 @@
       "type_label": "Wissenschaft, Technik & Planetarium",
       "type_icon": "🔬",
       "description": "360°-Fulldome-Sternenshows und Kinderprogramme auf dem Kreativpark Alter Schlachthof.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "planet-ka-karlsruhe-weihnachtsstern-2026-12-20",
-          "title": "Das Geheimnis des Weihnachtssterns – PLANET KA"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "naturkundemuseum-ka",
@@ -369,13 +301,8 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Vivarium mit lebenden Tieren, Dinosaurier-Saal und Familienführungen am Friedrichsplatz.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "smnk-karlsruhe-eiszeit-familientour-2026-12-19",
-          "title": "Dinos, Mammuts & Tiefsee: Familien-Expedition im Naturkundemuseum"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "kulturhalle-remchingen",
@@ -439,13 +366,8 @@
       "type_label": "Wissenschaft, Technik & Planetarium",
       "type_icon": "🔬",
       "description": "Dreisprachiges Hands-on-Wissenschaftszentrum (3–12 J.) mit Wasserwelt, Baustelle und Wochenend-Ateliers.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "le-vaisseau-strasbourg-winter-entdecker-2026-12-19",
-          "title": "Winter-Entdeckerwelt & Maker-Labor im Le Vaisseau"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "planetarium-strasbourg",
@@ -483,13 +405,8 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Wichtigstes elsässisches Familienportal mit nach Alter (3–6 J. / 7–12 J.) gefilterten Wochenend-Tipps.",
-      "events_count": 1,
-      "selected_events": [
-        {
-          "id": "le-vaisseau-strasbourg-winter-entdecker-2026-12-19",
-          "title": "Winter-Entdeckerwelt & Maker-Labor im Le Vaisseau"
-        }
-      ]
+      "events_count": 0,
+      "selected_events": []
     },
     {
       "id": "jds-alsace-enfants",
