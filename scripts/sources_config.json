@@ -545,6 +545,16 @@
       "type": "museum",
       "description": "Das kultur- und naturgeschichtliche Museum bietet ein vielfältiges Veranstaltungsprogramm mit Kinderworkshops, Erlebnisführungen und Familiensonntagen.",
       "enabled": true
+    },
+    {
+      "id": "schloss-rastatt",
+      "name": "Residenzschloss Rastatt",
+      "region": "Rastatt",
+      "country": "DE",
+      "url": "https://www.schloss-rastatt.de",
+      "type": "museum",
+      "description": "Die barocke Schlossanlage der Staatlichen Schlösser und Gärten bietet das ganze Jahr über kindgerechte Kostümführungen, Mitmachaktionen und Thementage für Familien an.",
+      "enabled": true
     }
   ]
 }

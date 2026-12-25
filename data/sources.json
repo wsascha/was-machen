@@ -11,9 +11,9 @@
     "weekend_start": "2026-12-25",
     "weekend_end": "2026-12-27",
     "weekend_label": "25.–27. Dezember 2026",
-    "last_updated": "2026-12-23T13:25:38Z",
+    "last_updated": "2026-12-25T09:58:52Z",
     "last_updated_display": "23. Dezember 2026, 14:25 Uhr",
-    "sources_checked_count": 48,
+    "sources_checked_count": 49,
     "total_events": 0,
     "sources_with_events_count": 0
   },
@@ -665,6 +665,19 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Das kultur- und naturgeschichtliche Museum bietet ein vielfältiges Veranstaltungsprogramm mit Kinderworkshops, Erlebnisführungen und Familiensonntagen.",
+      "events_count": 0,
+      "selected_events": []
+    },
+    {
+      "id": "schloss-rastatt",
+      "name": "Residenzschloss Rastatt",
+      "region": "Rastatt",
+      "country": "DE",
+      "url": "https://www.schloss-rastatt.de",
+      "type": "museum",
+      "type_label": "Museum, Schloss & Kunst",
+      "type_icon": "🏛️",
+      "description": "Die barocke Schlossanlage der Staatlichen Schlösser und Gärten bietet das ganze Jahr über kindgerechte Kostümführungen, Mitmachaktionen und Thementage für Familien an.",
       "events_count": 0,
       "selected_events": []
     }
