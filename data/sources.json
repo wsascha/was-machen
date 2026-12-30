@@ -11,11 +11,11 @@
     "weekend_start": "2027-01-01",
     "weekend_end": "2027-01-03",
     "weekend_label": "1.–3. Januar 2027",
-    "last_updated": "2026-12-28T15:58:52Z",
-    "last_updated_display": "28. Dezember 2026, 16:58 Uhr",
+    "last_updated": "2026-12-30T13:59:02Z",
+    "last_updated_display": "30. Dezember 2026, 14:59 Uhr",
     "sources_checked_count": 49,
-    "total_events": 0,
-    "sources_with_events_count": 0
+    "total_events": 11,
+    "sources_with_events_count": 15
   },
   "source_types": {
     "family_portal": {
@@ -93,8 +93,13 @@
       "type_label": "Wissenschaft, Technik & Planetarium",
       "type_icon": "🔬",
       "description": "Interaktives Kindermusikmuseum der Sigmund Kiener Stiftung mit Wochenend-Workshops & Führungen ab 5 Jahren.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "toccarion-kinder-musik-welt-baden-baden-2027-01-02",
+          "title": "TOCCARION Kinder-Musik-Welt: Klanglabor & Mitmach-Ausstellung"
+        }
+      ]
     },
     {
       "id": "baden-baden-events",
@@ -132,8 +137,13 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Kreativ-Workshops für Kinder, Eltern und Großeltern in der Lichtentaler Allee.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "museum-frieder-burda-kunstwerkstatt-2027-01-03",
+          "title": "Museum Frieder Burda: Offene Kunstwerkstatt für Familien"
+        }
+      ]
     },
     {
       "id": "unimog-museum-gaggenau",
@@ -145,8 +155,13 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Technik-Erlebnismuseum mit LEGO-Bautagen, Tüftel-Workshops und Mitfahrten auf dem Außenparcours.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "unimog-museum-gaggenau-winterspass-2027-01-02",
+          "title": "Unimog-Museum Gaggenau: Technik erleben & Mitfahrten"
+        }
+      ]
     },
     {
       "id": "klag-buehne-gaggenau",
@@ -184,8 +199,13 @@
       "type_label": "Natur, Tierpark & Freizeitpark",
       "type_icon": "🌲",
       "description": "Ranger-Touren, Walderlebnis und Ausstellung an der Schwarzwaldhochstraße (inkl. Revisions-Infos).",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "nationalparkzentrum-ruhestein-winterzauber-2027-01-01",
+          "title": "Nationalparkzentrum Ruhestein: Ausstellung & Winterspaziergang"
+        }
+      ]
     },
     {
       "id": "kaltenbronn-infozentrum",
@@ -197,8 +217,13 @@
       "type_label": "Natur, Tierpark & Freizeitpark",
       "type_icon": "🌲",
       "description": "Naturpädagogische Familienprogramme rund um Hochmoor, Wildgehege und Auerhahn.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "infozentrum-kaltenbronn-moor-winter-2027-01-02",
+          "title": "Infozentrum Kaltenbronn: Winterwald, Hochmoor & Wildgehege"
+        }
+      ]
     },
     {
       "id": "schloss-ettlingen",
@@ -210,8 +235,13 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Interaktive Mitmach-Ausstellungen („Zeitsprung Römer“ & „Leben auf der Burg“) für Kinder.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "schloss-ettlingen-kindermuseum-2027-01-02",
+          "title": "Museum im Schloss Ettlingen: Entdeckertour im Barockschloss"
+        }
+      ]
     },
     {
       "id": "karlsruher-kind",
@@ -223,8 +253,13 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Umfassendster tagesaktueller Familienkalender für Karlsruhe, Ettlingen, Bruchsal und die TechnologieRegion.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "marotte-figurentheater-karlsruhe-2027-01-02",
+          "title": "marotte Figurentheater Karlsruhe: Winterliches Puppentheater"
+        }
+      ]
     },
     {
       "id": "kafami-karlsruhe",
@@ -236,8 +271,13 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Kostenlose Stadtteil-Events, Familienzentren, Bewegungsangebote und Fahrradparcours in Karlsruhe.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "zkm-karlsruhe-familienprogramm-2027-01-02",
+          "title": "ZKM Karlsruhe: Medienkunst, Spieleklassiker & Mitmach-Ausstellung"
+        }
+      ]
     },
     {
       "id": "marotte-figurentheater",
@@ -249,8 +289,13 @@
       "type_label": "Theater, Bühne & Konzerte",
       "type_icon": "🎭",
       "description": "Renommiertes Figurentheater mit fast täglichen Vorstellungen für Kinder ab 3, 4 und 6 Jahren.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "marotte-figurentheater-karlsruhe-2027-01-02",
+          "title": "marotte Figurentheater Karlsruhe: Winterliches Puppentheater"
+        }
+      ]
     },
     {
       "id": "junges-staatstheater-ka",
@@ -275,8 +320,13 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Medienkunst, zkm_gameplay, Art-Action!-Sonntage und Robotik-/Kreativ-Workshops.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "zkm-karlsruhe-familienprogramm-2027-01-02",
+          "title": "ZKM Karlsruhe: Medienkunst, Spieleklassiker & Mitmach-Ausstellung"
+        }
+      ]
     },
     {
       "id": "planet-ka-karlsruhe",
@@ -288,8 +338,13 @@
       "type_label": "Wissenschaft, Technik & Planetarium",
       "type_icon": "🔬",
       "description": "360°-Fulldome-Sternenshows und Kinderprogramme auf dem Kreativpark Alter Schlachthof.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "planet-ka-karlsruhe-sternenhimmel-2027-01-02",
+          "title": "PLANET KA Karlsruhe: Kinder-Sternenshow unter der Kuppel"
+        }
+      ]
     },
     {
       "id": "naturkundemuseum-ka",
@@ -366,8 +421,13 @@
       "type_label": "Wissenschaft, Technik & Planetarium",
       "type_icon": "🔬",
       "description": "Dreisprachiges Hands-on-Wissenschaftszentrum (3–12 J.) mit Wasserwelt, Baustelle und Wochenend-Ateliers.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "le-vaisseau-strasbourg-entdeckerwelt-2027-01-02",
+          "title": "Le Vaisseau Straßburg: Das zweisprachige Wissenschaftszentrum"
+        }
+      ]
     },
     {
       "id": "planetarium-strasbourg",
@@ -392,8 +452,13 @@
       "type_label": "Museum, Schloss & Kunst",
       "type_icon": "🏛️",
       "description": "Zweisprachiges Bilderbuch- und Spielzeugmuseum Tomi Ungerer sowie Familienprogramm der Straßburger Museen.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "musee-tomi-ungerer-strasbourg-2027-01-02",
+          "title": "Musée Tomi Ungerer Straßburg: Bilderbuch- & Zeichenwelt"
+        }
+      ]
     },
     {
       "id": "kidiklik-alsace",
@@ -405,8 +470,13 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Wichtigstes elsässisches Familienportal mit nach Alter (3–6 J. / 7–12 J.) gefilterten Wochenend-Tipps.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "le-vaisseau-strasbourg-entdeckerwelt-2027-01-02",
+          "title": "Le Vaisseau Straßburg: Das zweisprachige Wissenschaftszentrum"
+        }
+      ]
     },
     {
       "id": "jds-alsace-enfants",
@@ -418,8 +488,13 @@
       "type_label": "Familien- & Kinderportal",
       "type_icon": "👨‍👩‍👧‍👦",
       "description": "Großer Veranstaltungskalender für Kinderfeste, Märkte, Ausstellungen und Shows im Elsass.",
-      "events_count": 0,
-      "selected_events": []
+      "events_count": 1,
+      "selected_events": [
+        {
+          "id": "musee-tomi-ungerer-strasbourg-2027-01-02",
+          "title": "Musée Tomi Ungerer Straßburg: Bilderbuch- & Zeichenwelt"
+        }
+      ]
     },
     {
       "id": "soufflenheim-haguenau-tourisme",

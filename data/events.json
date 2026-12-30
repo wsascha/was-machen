@@ -11,11 +11,1051 @@
     "weekend_start": "2027-01-01",
     "weekend_end": "2027-01-03",
     "weekend_label": "1.–3. Januar 2027",
-    "last_updated": "2026-12-28T15:58:52Z",
-    "last_updated_display": "28. Dezember 2026, 16:58 Uhr",
+    "last_updated": "2026-12-30T13:59:02Z",
+    "last_updated_display": "30. Dezember 2026, 14:59 Uhr",
     "sources_checked_count": 49,
-    "total_events": 0,
-    "sources_with_events_count": 0
+    "total_events": 11,
+    "sources_with_events_count": 15
   },
-  "events": []
+  "events": [
+    {
+      "id": "le-vaisseau-strasbourg-entdeckerwelt-2027-01-02",
+      "title": "Le Vaisseau Straßburg: Das zweisprachige Wissenschaftszentrum",
+      "subtitle": "Wasserwelt, Baustelle, Natur und Experimente auf Deutsch und Französisch",
+      "short_pin_label": "Le Vaisseau (FR)",
+      "category": "museum",
+      "weather_type": "indoor",
+      "country": "FR",
+      "language_badge": "Zweisprachig DE / FR",
+      "region": "Elsass / Straßburg",
+      "city": "Strasbourg",
+      "venue_name": "Le Vaisseau",
+      "address": "1 bis Rue Philippe Dollinger, 67100 Strasbourg, Frankreich",
+      "coordinates": {
+        "lat": 48.5734,
+        "lon": 7.7728
+      },
+      "drive_minutes_from_buehl": 44,
+      "distance_km_from_buehl": 46,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · 10:00–18:00 Uhr",
+      "duration_display": "3–4 Stunden",
+      "family_score": 9.5,
+      "summary": "Eines der besten Kinder-Wissenschaftsmuseen Europas liegt nur 45 Minuten entfernt: komplett zweisprachig und voller Action.",
+      "detailed_description": "Im Le Vaisseau lautet das Motto: Wissenschaft durch Spielen entdecken. Auf über 4.000 Quadratmetern erwarten Familien Themenwelten rund um Wasser (Schleusen bauen und Boote steuern), eine Großbaustelle mit Schaumstoffsteinen und Kränen für Kinder, einen menschlichen Körper-Parcours, Logikrätsel und einen Bereich zur Tierwelt. Alle Texte, Videos und Beschilderungen sind konsequent auf Deutsch, Französisch und Englisch verfügbar.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (herausragend für alle Altersstufen)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Eigener Baustellenbereich für 3–6-Jährige sowie riesige Wasser-Spielbecken mit wasserfesten Schürzen.",
+        "notes_6_9": "Mathe-Knobeleien, Akustik-Experimente, Kletter-Labyrinth im Dunkeln und digitale Werkstätten."
+      },
+      "parking_info": "Eigener, gebührenpflichtiger Besucherparkplatz direkt am Le Vaisseau vorhanden.",
+      "booking_info": "Online-Ticketkauf wird für das Ferienwochenende zum Jahresanfang dringend empfohlen, um Wartezeiten zu vermeiden.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.8,
+          "reason": "Dedizierte Spielzonen sowohl für 3–6 Jahre als auch für 7–12 Jahre."
+        },
+        "experience_value": {
+          "score": 9.8,
+          "reason": "Unfassbare Vielfalt an Experimenten, Wassertechnik und Bewegungsstationen."
+        },
+        "weather_suitability": {
+          "score": 9.8,
+          "reason": "Große, helle Indoor-Erlebniswelt ideal für kalte Januartage."
+        },
+        "relaxation_parents": {
+          "score": 8.8,
+          "reason": "Kinder sind stundenlang beschäftigt; viele Sitzgelegenheiten und guter Überblick in den Zonen."
+        },
+        "travel_parking": {
+          "score": 8.9,
+          "reason": "Ca. 45 Minuten ab Bühl über die A35/Rheinbrücke mit direktem Parkplatz."
+        },
+        "infrastructure_food": {
+          "score": 9.2,
+          "reason": "Cafeteria und eigener Picknickraum für mitgebrachte Speisen vorhanden."
+        },
+        "language_accessibility": {
+          "score": 9.6,
+          "reason": "Vorbildlich zweisprachig (Deutsch & Französisch) an jeder Station."
+        }
+      },
+      "pros": [
+        "Komplett auf Deutsch und Französisch beschriftet",
+        "Riesige Wasser-Erlebniswelt und Kinderbaustelle",
+        "Picknickbereich für eigene Snacks vorhanden"
+      ],
+      "tips_and_watchouts": [
+        "Wechselshirt für den großen Wasserbereich mitnehmen",
+        "In Frankreich ist am 02.01. noch Weihnachtsferienzeit – früh am Morgen anreisen"
+      ],
+      "tags": [
+        "Elsass",
+        "Wissenschaft",
+        "Wasserwelt",
+        "Zweisprachig",
+        "Indoor"
+      ],
+      "sources": [
+        {
+          "name": "Le Vaisseau Strasbourg",
+          "url": "https://www.levaisseau.com/"
+        },
+        {
+          "name": "Kidiklik Alsace",
+          "url": "https://67.kidiklik.fr/"
+        }
+      ],
+      "price_info": "Regulär ca. 12 EUR pro Person ab 3 Jahren, Familientarife und ermäßigte Nachmittagstickets verfügbar."
+    },
+    {
+      "id": "toccarion-kinder-musik-welt-baden-baden-2027-01-02",
+      "title": "TOCCARION Kinder-Musik-Welt: Klanglabor & Mitmach-Ausstellung",
+      "subtitle": "Interaktive Musik-Erlebniswelt im Festspielhaus Baden-Baden",
+      "short_pin_label": "TOCCARION Musikwelt",
+      "category": "museum",
+      "weather_type": "indoor",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Baden-Baden",
+      "city": "Baden-Baden",
+      "venue_name": "TOCCARION im Festspielhaus Baden-Baden",
+      "address": "Beim Alten Bahnhof 2, 76530 Baden-Baden",
+      "coordinates": {
+        "lat": 48.7654,
+        "lon": 8.2321
+      },
+      "drive_minutes_from_buehl": 18,
+      "distance_km_from_buehl": 15,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · 10:00–17:00 Uhr",
+      "duration_display": "2–2,5 Stunden",
+      "family_score": 9.4,
+      "summary": "Musik anfassen, ausprobieren und selbst komponieren: Das interaktive Klang-Paradies für Kinder von 4 bis 9 Jahren direkt in Baden-Baden.",
+      "detailed_description": "In der Kinder-Musik-Welt der Sigmund Kiener Stiftung entdecken Kinder auf spielerische Weise Rhythmus, Töne und Instrumente. An über zehn interaktiven Stationen dürfen kleine Besucher auf einer begehbaren Klaviatur hüpfen, am Dirigentenpult ein virtuelles Orchester leiten, im Klanglabor experimentieren oder auf der Showbühne tanzen. Begleitet werden die Familien von geschulten Musik-Guides, sodass auch ohne musikalische Vorkenntnisse sofort Spielfreude aufkommt.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (ideal für beide Altersgruppen)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Begehbares Riesenklavier, Klangbausteine und fantasievolle Klanggeschichten begeistern schon Kindergartenkinder.",
+        "notes_6_9": "Grundschulkinder lieben das digitale Komponier-Studio, das Dirigieren und die Instrumenten-Experimente."
+      },
+      "parking_info": "Direkt am Festspielhaus steht das Parkhaus Festspielhaus zur Verfügung (ca. 2 Min. Fußweg zum Eingang).",
+      "booking_info": "Zeitfenster-Tickets unbedingt vorab online buchen, da die Besucherzahl pro Führung/Slot am Wochenende begrenzt ist.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.5,
+          "reason": "Perfekt auf Kinder zwischen 4 und 10 Jahren zugeschnitten, sowohl haptisch als auch technisch."
+        },
+        "experience_value": {
+          "score": 9.5,
+          "reason": "Einzigartiges Mitmach-Konzept, bei dem Kinder laut sein und alles berühren dürfen."
+        },
+        "weather_suitability": {
+          "score": 10.0,
+          "reason": "Komplett wetterunabhängig in warmen, gepflegten Innenräumen."
+        },
+        "relaxation_parents": {
+          "score": 8.8,
+          "reason": "Übersichtliche Räume und geschulte Guides entlasten Eltern spürbar."
+        },
+        "travel_parking": {
+          "score": 9.5,
+          "reason": "Nur knapp 18 Minuten von Bühl entfernt mit eigenem Parkhaus direkt vor Ort."
+        },
+        "infrastructure_food": {
+          "score": 8.5,
+          "reason": "Saubere Sanitäranlagen mit Wickelbereich; Gastronomie im Festspielhaus und umliegenden Cafés."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Komplett auf Deutsch, vieles funktioniert intuitiv über Musik und Bewegung."
+        }
+      },
+      "pros": [
+        "Nur ca. 18 Minuten Anfahrt von Bühl",
+        "Alles darf angefasst und ausprobiert werden",
+        "Perfekte Schlechtwetter-Aktivität im Januar"
+      ],
+      "tips_and_watchouts": [
+        "Rutschfeste Socken oder Hausschuhe für den Spielbereich mitbringen",
+        "Am ersten Januar-Wochenende frühzeitig Online-Slots sichern"
+      ],
+      "tags": [
+        "Musik",
+        "Indoor",
+        "Mitmachmuseum",
+        "Baden-Baden",
+        "Ferienprogramm"
+      ],
+      "sources": [
+        {
+          "name": "TOCCARION Kinder-Musik-Welt Baden-Baden",
+          "url": "https://toccarion.de/programm/"
+        }
+      ],
+      "price_info": "Kinder ca. 9–11 EUR, Erwachsene ca. 12–14 EUR; Familientickets verfügbar."
+    },
+    {
+      "id": "zkm-karlsruhe-familienprogramm-2027-01-02",
+      "title": "ZKM Karlsruhe: Medienkunst, Spieleklassiker & Mitmach-Ausstellung",
+      "subtitle": "Interaktive Lichträume, spielbare Retro-Games und kreative Wochenend-Workshops",
+      "short_pin_label": "ZKM Karlsruhe",
+      "category": "action",
+      "weather_type": "indoor",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Karlsruhe",
+      "city": "Karlsruhe",
+      "venue_name": "ZKM | Zentrum für Kunst und Medien",
+      "address": "Lorenzstraße 19, 76135 Karlsruhe",
+      "coordinates": {
+        "lat": 49.0014,
+        "lon": 8.3836
+      },
+      "drive_minutes_from_buehl": 40,
+      "distance_km_from_buehl": 49,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · 11:00–18:00 Uhr",
+      "duration_display": "2,5–3,5 Stunden",
+      "family_score": 9.3,
+      "summary": "Bewegung, Licht, Klang und Games: Das ZKM verwandelt Kunst in ein riesiges interaktives Spiel- und Experimentierfeld für Kinder.",
+      "detailed_description": "Im riesigen ehemaligen Fabrikgebäude des ZKM erleben Familien Kunst einmal ganz anders: Auf digitale Bodenprojektionen reagieren Farben bei jedem Schritt, Klangskulpturen lassen sich durch Bewegung steuern und in der bekannten Spieleausstellung ZKM_Gameplay können Eltern ihren Kindern erste Videospiel-Klassiker zeigen und gemeinsam spielen. Dazu bietet das ZKM an Wochenenden häufig offene Familien-Workshops oder Baukasten-Bereiche an.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (besonders interaktiv und bewegungsfreudig)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Leuchtende Bodenprojektionen zum Draufspringen und bunte Licht- und Klanginstallationen.",
+        "notes_6_9": "Perfekt für die Gameplay-Spielekonsolen, interaktive Robotik und Medien-Experimente."
+      },
+      "parking_info": "Großes öffentliches Parkhaus ZKM direkt unter dem Gebäude (Zufahrt über Brauerstraße).",
+      "booking_info": "Tickets an der Kasse oder online; für spezielle Wochenend-Workshops Plätze vorab im ZKM-Kalender prüfen.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.0,
+          "reason": "Stark erlebnis- und spielorientiert, Kinder dürfen aktiv teilnehmen."
+        },
+        "experience_value": {
+          "score": 9.4,
+          "reason": "Riesige Hallen mit Wow-Effekten bei Licht, Sound und Games."
+        },
+        "weather_suitability": {
+          "score": 10.0,
+          "reason": "Ideal bei Regen, Frost oder grauem Januarwetter."
+        },
+        "relaxation_parents": {
+          "score": 8.7,
+          "reason": "Weitläufige Architektur mit vielen Sitzmöglichkeiten und Spaßfaktor auch für Erwachsene."
+        },
+        "travel_parking": {
+          "score": 9.2,
+          "reason": "Nur 40 Min. von Bühl über A5 und direktes Parkhaus unterm Haus (trockenen Fußes rein)."
+        },
+        "infrastructure_food": {
+          "score": 9.0,
+          "reason": "Schönes Bistro mint direkt im ZKM sowie benachbarte Gastronomie am Kino/Hallenbau."
+        },
+        "language_accessibility": {
+          "score": 9.6,
+          "reason": "Deutsch und Englisch; vieles funktioniert komplett nonverbal durch Ausprobieren."
+        }
+      },
+      "pros": [
+        "Tiefgarage direkt unter dem Museum – ideal bei Kälte",
+        "Spielbare Computerspiel-Ausstellung für Groß und Klein",
+        "Viel Platz zum Entdecken und Staunen"
+      ],
+      "tips_and_watchouts": [
+        "Bei sehr kleinen Kindern (4 Jahre) das Spielzeitlimit an den Gameplay-Monitoren im Blick behalten",
+        "Für die Lichtinstallationen und Baukasten-Bereiche mindestens 2,5 Stunden einplanen"
+      ],
+      "tags": [
+        "Medienkunst",
+        "Gaming",
+        "Interaktiv",
+        "Karlsruhe",
+        "Indoor"
+      ],
+      "sources": [
+        {
+          "name": "ZKM Karlsruhe Veranstaltungen",
+          "url": "https://zkm.de/de/veranstaltungen"
+        },
+        {
+          "name": "KaFaMi Karlsruher Familienportal",
+          "url": "https://www.kafami.de/"
+        }
+      ],
+      "price_info": "Erwachsene ca. 10–12 EUR, Kinder und Jugendliche unter 18 Jahren Eintritt frei."
+    },
+    {
+      "id": "planet-ka-karlsruhe-sternenhimmel-2027-01-02",
+      "title": "PLANET KA Karlsruhe: Kinder-Sternenshow unter der Kuppel",
+      "subtitle": "Astronomie und Weltraum-Abenteuer für kleine Entdecker im neuen Planetarium",
+      "short_pin_label": "PLANET KA",
+      "category": "museum",
+      "weather_type": "indoor",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Karlsruhe",
+      "city": "Karlsruhe",
+      "venue_name": "PLANET KA Planetarium Karlsruhe",
+      "address": "Stuttgarter Straße 21, 76137 Karlsruhe",
+      "coordinates": {
+        "lat": 48.9942,
+        "lon": 8.4095
+      },
+      "drive_minutes_from_buehl": 38,
+      "distance_km_from_buehl": 48,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · Familienprogramme ab 11:00 / 14:00 Uhr",
+      "duration_display": "ca. 1,5 Stunden",
+      "family_score": 9.2,
+      "summary": "Zurücklehnen und ins All abheben: In den modernen Sternenshows für Kinder ab 4 Jahren werden Planeten und Sternbilder greifbar.",
+      "detailed_description": "Im PLANET KA direkt hinter dem Karlsruher Hauptbahnhof begeben sich Familien auf eine virtuelle Reise durch unser Sonnensystem. Speziell für junge Zuschauer konzipierte 360-Grad-Kuppelshows wie Reisen mit der Maus, dem kleinen Stern oder Mondabenteuer verbinden kindgerechte Geschichten mit echtem Staunen über den funkelnden Wintersternenhimmel.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (je nach Show-Auswahl)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Nachmittagsshows speziell ab 4 Jahren mit märchenhaften Geschichten rund um Mond und Sterne.",
+        "notes_6_9": "Grundschulkinder faszinieren vor allem Shows zu Planeten, Raketen und dem Wintersternenhimmel."
+      },
+      "parking_info": "Parkplätze am Karlsruher Hauptbahnhof Süd oder im nahegelegenen Parkhaus am Bahnhof.",
+      "booking_info": "Unbedingt vorab online Tickets für die gewünschte Kindervorstellung buchen.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 8.9,
+          "reason": "Speziell abgestimmte Kindershows mit altersgerechter Erzählweise."
+        },
+        "experience_value": {
+          "score": 9.2,
+          "reason": "Eindrucksvolle Rundum-Projektion begeistert Kinder nachhaltig."
+        },
+        "weather_suitability": {
+          "score": 10.0,
+          "reason": "Ideal für trübe oder kalte Wintertage."
+        },
+        "relaxation_parents": {
+          "score": 9.3,
+          "reason": "Bequeme Liegesessel unter der Sternenkuppel sorgen für echte Entspannung."
+        },
+        "travel_parking": {
+          "score": 8.6,
+          "reason": "Schnelle Anbindung über die A5 Richtung Hauptbahnhof Karlsruhe."
+        },
+        "infrastructure_food": {
+          "score": 8.2,
+          "reason": "Snack- und Getränkemöglichkeiten in der Nähe des Hauptbahnhofs oder kombiniert mit dem Zoo nebenan."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Vollständig deutschsprachig vertont."
+        }
+      },
+      "pros": [
+        "Gemütliche Liegesessel für Eltern und Kinder",
+        "Beeindruckende 360-Grad-Weltraumprojektion",
+        "Gut kombinierbar mit Naturkundemuseum oder Stadtgarten"
+      ],
+      "tips_and_watchouts": [
+        "Bei Kindern ab 4 Jahren explizit auf die Altersfreigabe der jeweiligen Show achten (es wird dunkel in der Kuppel)",
+        "15 Minuten vor Vorstellungsbeginn vor Ort sein, da nach Start kein Einlass mehr möglich ist"
+      ],
+      "tags": [
+        "Weltraum",
+        "Sterne",
+        "Planetarium",
+        "Indoor",
+        "Karlsruhe"
+      ],
+      "sources": [
+        {
+          "name": "PLANET KA Planetarium Karlsruhe",
+          "url": "https://www.planet-ka.de/programm/"
+        }
+      ],
+      "price_info": "Kinder ca. 7–8 EUR, Erwachsene ca. 10–12 EUR."
+    },
+    {
+      "id": "marotte-figurentheater-karlsruhe-2027-01-02",
+      "title": "marotte Figurentheater Karlsruhe: Winterliches Puppentheater",
+      "subtitle": "Liebenswerte Nachmittagsstücke für kleine und große Theaterfans",
+      "short_pin_label": "marotte Theater KA",
+      "category": "theater",
+      "weather_type": "indoor",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Karlsruhe",
+      "city": "Karlsruhe",
+      "venue_name": "marotte Figurentheater",
+      "address": "Kaiserallee 11, 76133 Karlsruhe",
+      "coordinates": {
+        "lat": 49.0099,
+        "lon": 8.3879
+      },
+      "drive_minutes_from_buehl": 42,
+      "distance_km_from_buehl": 50,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · Nachmittagsvorstellungen 15:00 Uhr",
+      "duration_display": "ca. 1–1,5 Stunden",
+      "family_score": 9.2,
+      "summary": "Intimes, hochklassiges Figurentheater mit beliebten Kinderbuch-Klassikern – perfekt für einen gemütlichen Winternachmittag.",
+      "detailed_description": "Das Karlsruher marotte Figurentheater zählt zu den renommiertesten Puppentheatern Deutschlands. In gemütlicher, kindgerechter Atmosphäre werden Klassiker wie Pettersson und Findus, Der kleine Eisbär oder Märchenadaptionen liebevoll mit Handpuppen, Marionetten und Objekten zum Leben erweckt. Die Stücke dauern meist rund 50 Minuten ohne Pause und fesseln Kinder ab 4 Jahren durch direkten Kontakt zu den Spielern.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (je nach Stück ab 3/4 oder 5 Jahren)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Ideal als erstes echtes Theatererlebnis durch überschaubare Spieldauer von ca. 50 Minuten.",
+        "notes_6_9": "Witzige Dialoge und detailreiche Puppenkunst begeistern auch ältere Geschwister und Eltern."
+      },
+      "parking_info": "Parkhaus Mühlburger Tor oder Parkhaus Stephanplatz wenige Gehminuten vom Theater entfernt.",
+      "booking_info": "Karten unbedingt vorab online im Spielplan reservieren, da die Wochenendvorstellungen in den Ferien oft ausverkauft sind.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.4,
+          "reason": "Altersangaben pro Stück helfen präzise; sehr liebevolle Ansprache der Kinder."
+        },
+        "experience_value": {
+          "score": 9.1,
+          "reason": "Magische Theateratmosphäre fernab von Bildschirmen."
+        },
+        "weather_suitability": {
+          "score": 10.0,
+          "reason": "Perfekte warme Indoor-Aktivität für einen kalten Januarnachmittag."
+        },
+        "relaxation_parents": {
+          "score": 8.9,
+          "reason": "Entspanntes Zurücklehnen und Mitlachen während der Vorstellung."
+        },
+        "travel_parking": {
+          "score": 8.2,
+          "reason": "Ca. 40–45 Min. Fahrt über A5 nach Karlsruhe, City-Parkhäuser in der Nähe."
+        },
+        "infrastructure_food": {
+          "score": 8.4,
+          "reason": "Theaterfoyer mit Getränken und viele familienfreundliche Bäckereien/Cafés entlang der Kaiserallee."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Klar und lebendig auf Deutsch gespielt."
+        }
+      },
+      "pros": [
+        "Eines der besten Figurentheater der Region",
+        "Perfekte Vorstellungsdauer von ca. 50 Minuten",
+        "Zentrale Lage in Karlsruhe, gut mit Café-Besuch kombinierbar"
+      ],
+      "tips_and_watchouts": [
+        "Rechtzeitig im Vorverkauf buchen",
+        "Spielplan auf konkretes Stück am 02./03.01.2027 und jeweilige Altersfreigabe prüfen"
+      ],
+      "tags": [
+        "Figurentheater",
+        "Kultur",
+        "Indoor",
+        "Karlsruhe",
+        "Puppentheater"
+      ],
+      "sources": [
+        {
+          "name": "marotte Figurentheater Karlsruhe",
+          "url": "https://www.marotte-figurentheater.de/spielplan/"
+        },
+        {
+          "name": "Karlsruher Kind",
+          "url": "https://www.karlsruher-kind.de/"
+        }
+      ],
+      "price_info": "Kinder ca. 9–10 EUR, Erwachsene ca. 12–14 EUR."
+    },
+    {
+      "id": "museum-frieder-burda-kunstwerkstatt-2027-01-03",
+      "title": "Museum Frieder Burda: Offene Kunstwerkstatt für Familien",
+      "subtitle": "Kreatives Malen, Basteln und Gestalten direkt an der Lichtentaler Allee",
+      "short_pin_label": "Kunstwerkstatt Baden-Baden",
+      "category": "creative",
+      "weather_type": "indoor",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Baden-Baden",
+      "city": "Baden-Baden",
+      "venue_name": "Museum Frieder Burda (Kunstwerkstatt)",
+      "address": "Lichtentaler Allee 8b, 76530 Baden-Baden",
+      "coordinates": {
+        "lat": 48.7589,
+        "lon": 8.2378
+      },
+      "drive_minutes_from_buehl": 19,
+      "distance_km_from_buehl": 15,
+      "days": [
+        "2027-01-03"
+      ],
+      "date_display": "So, 03.01.2027 · 14:00–17:00 Uhr (Museum 10:00–18:00 Uhr)",
+      "duration_display": "1,5–2,5 Stunden",
+      "family_score": 9.1,
+      "summary": "Inspirierender Sonntag für kleine Künstler: Gemeinsam mit Kunstpädagoginnen frei malen, drucken und eigene Kunstwerke mit nach Hause nehmen.",
+      "detailed_description": "Jeden ersten Sonntag im Monat öffnet das renommierte Museum Frieder Burda seine helle Kunstwerkstatt für Familien. Inspiriert von der aktuellen Ausstellung experimentieren Kinder und Eltern gemeinsam mit Farben, Pinseln, Papier und vielfältigen Materialien. Auch schon Vorschulkinder können ohne Druck kreativ werden, während ältere Kinder spannende Techniken kennenlernen. Davor oder danach bietet sich ein kurzer Spaziergang durch die angrenzende Lichtentaler Allee an.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (ideal für kreative Nachmittage)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Bunte Farben, großformatiges Papier und geduldige Unterstützung vor Ort.",
+        "notes_6_9": "Spannende neue Druck- und Maltechniken passend zu den Kunstwerken im Haus."
+      },
+      "parking_info": "Kongresshaus-Garage / Parkhaus Kurpark (ca. 4 Min. Fußweg durch die Allee).",
+      "booking_info": "Offenes Angebot ohne Voranmeldung; kurze Rückfrage am Empfang oder online vorab empfohlen.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.0,
+          "reason": "Freies Arbeiten passt sich flexibel an 4-jährige wie 9-jährige Kinder an."
+        },
+        "experience_value": {
+          "score": 8.8,
+          "reason": "Kunst zum Selbermachen in erstklassigem Ambiente."
+        },
+        "weather_suitability": {
+          "score": 9.6,
+          "reason": "Indoor-Atelier mit optionalem Spaziergang im Kurpark nebenan."
+        },
+        "relaxation_parents": {
+          "score": 9.2,
+          "reason": "Ruhige, konzentrierte Atmosphäre – Eltern dürfen mitmalen oder in Ruhe schauen."
+        },
+        "travel_parking": {
+          "score": 9.0,
+          "reason": "Nur 19 Minuten ab Bühl, zentrales Parkhaus in Gehweite."
+        },
+        "infrastructure_food": {
+          "score": 8.6,
+          "reason": "Gepflegtes Museumscafé und weitere Konditoreien im nahen Zentrum von Baden-Baden."
+        },
+        "language_accessibility": {
+          "score": 9.7,
+          "reason": "Deutschsprachige Betreuung vor Ort."
+        }
+      },
+      "pros": [
+        "Kurze Anfahrt aus Bühl",
+        "Kostenlose oder sehr günstige Materialnutzung in der offenen Werkstatt",
+        "Schöne Kombination aus Kreativität drinnen und Parkspaziergang draußen"
+      ],
+      "tips_and_watchouts": [
+        "Kleidung anziehen, die ein paar Farbspritzer verträgt (Malkittel vorhanden)",
+        "Uhrzeit der offenen Familienwerkstatt am 03.01.2027 auf der Website kurz rückbestätigen"
+      ],
+      "tags": [
+        "Kunst",
+        "Basteln",
+        "Kreativ",
+        "Baden-Baden",
+        "Sonntag"
+      ],
+      "sources": [
+        {
+          "name": "Museum Frieder Burda – Kunstwerkstatt",
+          "url": "https://www.museum-frieder-burda.de/de/kunstwerkstatt/"
+        }
+      ],
+      "price_info": "Kinder und Jugendliche bis 18 Jahre im Museum frei; kleiner Unkostenbeitrag oder im Museumseintritt enthalten."
+    },
+    {
+      "id": "unimog-museum-gaggenau-winterspass-2027-01-02",
+      "title": "Unimog-Museum Gaggenau: Technik erleben & Mitfahrten",
+      "subtitle": "Große Fahrzeuge, Mitmach-Stationen und Außenparcours im Murgtal",
+      "short_pin_label": "Unimog-Museum",
+      "category": "museum",
+      "weather_type": "mixed",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Murgtal / Gaggenau",
+      "city": "Gaggenau",
+      "venue_name": "Unimog-Museum Gaggenau",
+      "address": "An der B462, Ausfahrt Schloss Rotenfels, 76571 Gaggenau",
+      "coordinates": {
+        "lat": 48.8152,
+        "lon": 8.3046
+      },
+      "drive_minutes_from_buehl": 24,
+      "distance_km_from_buehl": 22,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · 10:00–17:00 Uhr",
+      "duration_display": "2–3 Stunden",
+      "family_score": 9.1,
+      "summary": "Einsteigen, lenken und über steile Rampen fahren: Im Unimog-Museum erleben Kinder echte Nutzfahrzeug-Power aus nächster Nähe.",
+      "detailed_description": "Im großzügigen Unimog-Museum dürfen Kinder nicht nur historische und moderne Einsatzfahrzeuge von Feuerwehr bis Winterdienst bestaunen, sondern auch in ausgewählte Fahrerhäuser klettern. Das absolute Highlight für die ganze Familie sind die spektakulären Mitfahrten auf dem Außenparcours mit 100 Prozent Steigung und Schräglage. In der Ausstellung laden technische Spiel- und Experimentierstationen zum Tüfteln ein.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (ideal für Technik- und Fahrzeugfans)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Riesige Räder, Feuerwehr-Unimogs und das Klettern ins Führerhaus sorgen für große Augen.",
+        "notes_6_9": "Die Geländefahrt auf dem Außenparcours und das Verstehen der Fahrzeugtechnik sind ein echtes Abenteuer."
+      },
+      "parking_info": "Kostenfreie Besucherparkplätze direkt vor dem Museumseingang in ausreichender Zahl vorhanden.",
+      "booking_info": "Eintrittskarten an der Tageskasse erhältlich; Fahrten auf dem Außenparcours direkt vor Ort je nach Witterung zubuchen.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.0,
+          "reason": "Fahrzeuge und Action sprechen Kindergarten- wie Grundschulkinder gleichermaßen an."
+        },
+        "experience_value": {
+          "score": 9.4,
+          "reason": "Die Kombination aus Museumshalle und echter Geländemitfahrt ist ein Alleinstellungsmerkmal."
+        },
+        "weather_suitability": {
+          "score": 8.8,
+          "reason": "Ausstellung komplett indoor, nur die kurzen Parcours-Fahrten finden im Freien statt."
+        },
+        "relaxation_parents": {
+          "score": 8.9,
+          "reason": "Weitläufige Halle ohne Gedränge mit schöner Café-Ecke zum Ausruhen."
+        },
+        "travel_parking": {
+          "score": 9.6,
+          "reason": "Schnelle Anfahrt über die B3/B462 und kostenlose Parkplätze direkt vor der Tür."
+        },
+        "infrastructure_food": {
+          "score": 8.7,
+          "reason": "Gutes Museumsbistro mit Kaffee, Kuchen und kleinen Snacks direkt im Foyer."
+        },
+        "language_accessibility": {
+          "score": 9.5,
+          "reason": "Deutschsprachig, stark visuell und erlebnisorientiert."
+        }
+      },
+      "pros": [
+        "Kostenloses Parken direkt vor der Tür",
+        "Kinder dürfen in echte Unimog-Kabinen klettern",
+        "Spektakuläre Mitfahrt auf dem Außenparcours"
+      ],
+      "tips_and_watchouts": [
+        "Für die Außenparcours-Mitfahrt warme Jacken und Mützen einplanen",
+        "Bei Schnee oder Glatteis vorab auf der Website prüfen, ob der Außenparcours fährt"
+      ],
+      "tags": [
+        "Fahrzeuge",
+        "Technik",
+        "Abenteuer",
+        "Gaggenau",
+        "Murgtal"
+      ],
+      "sources": [
+        {
+          "name": "Unimog-Museum Gaggenau",
+          "url": "https://www.unimog-museum.com/"
+        }
+      ],
+      "price_info": "Eintritt Erwachsene ca. 7,50 EUR, Kinder bis 6 Jahre frei, 6–14 Jahre ca. 5,50 EUR; Mitfahrt Parcours extra ca. 5 EUR."
+    },
+    {
+      "id": "nationalparkzentrum-ruhestein-winterzauber-2027-01-01",
+      "title": "Nationalparkzentrum Ruhestein: Ausstellung & Winterspaziergang",
+      "subtitle": "Multimediale Waldausstellung und frische Schwarzwaldluft auf 915 Metern",
+      "short_pin_label": "Ruhestein Schwarzwald",
+      "category": "nature",
+      "weather_type": "mixed",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Nordschwarzwald",
+      "city": "Baiersbronn / Seebach",
+      "venue_name": "Nationalparkzentrum Ruhestein",
+      "address": "Ruhestein 2, 72270 Baiersbronn",
+      "coordinates": {
+        "lat": 48.5612,
+        "lon": 8.2211
+      },
+      "drive_minutes_from_buehl": 28,
+      "distance_km_from_buehl": 23,
+      "days": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Fr, 01.01. bis So, 03.01.2027 · Ausstellung 10:00–17:00 Uhr (Neujahr ab 11:00 Uhr)",
+      "duration_display": "2,5–3,5 Stunden",
+      "family_score": 9.1,
+      "summary": "Ideal für den Neujahrsausflug oder das Wochenende: Moderne Erlebnisausstellung drinnen und Schneeabenteuer auf der Schwarzwaldhochstraße draußen.",
+      "detailed_description": "Hoch oben auf der Schwarzwaldhochstraße verbindet das imposante Nationalparkzentrum Naturerlebnis mit moderner Indoor-Ausstellung. Im Inneren spazieren Kinder durch die Baumkronen, entdecken versteckte Waldtiere im Dunkeln, fühlen Holz und Moos und erleben den Kreislauf des Urwalds im 360-Grad-Kino. Direkt vor der Tür wartet der winterliche Nordschwarzwald – je nach Schneelage mit kleinem Schlittenhang oder kurzem Spaziergang zum Skywalk.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (ideal für Naturliebhaber)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Kleine Tierverstecke, Taststationen und das kurze Schlittenfahren vor dem Zentrum.",
+        "notes_6_9": "Die digitale Spurensuche im Wald und der Aussichts-Steg zwischen den Baumwipfeln begeistern."
+      },
+      "parking_info": "Großer Parkplatz direkt am Nationalparkzentrum (Parkgebühr per Automat oder App).",
+      "booking_info": "Keine Voranmeldung nötig für den individuellen Besuch; Winter-Rangerführungen über den Veranstaltungskalender prüfen.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.0,
+          "reason": "Sehr anschauliche, verspielte Ausstellung für Kinder und Naturabenteuer vor der Tür."
+        },
+        "experience_value": {
+          "score": 9.3,
+          "reason": "Toller Kontrast aus moderner Architektur, Walderlebnis und Höhenluft."
+        },
+        "weather_suitability": {
+          "score": 9.0,
+          "reason": "Bei Schneesturm komplett drinnen erlebbar, bei Sonne perfekt kombiniert mit Winterspaziergang."
+        },
+        "relaxation_parents": {
+          "score": 9.0,
+          "reason": "Entschleunigend, wunderschöne Aussicht und sehr angenehme Café-Atmosphäre."
+        },
+        "travel_parking": {
+          "score": 8.9,
+          "reason": "Nur knapp 28 Minuten über die B500 ab Bühl; bei Schnee Winterreifen nötig."
+        },
+        "infrastructure_food": {
+          "score": 9.0,
+          "reason": "Modernes Café mit warmen Suppen, Kuchen, Kinderstühlen und Top-Sanitäranlagen."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Komplett deutschsprachig und intuitiv gestaltet."
+        }
+      },
+      "pros": [
+        "Kurze Anfahrt von Bühl direkt auf die Schwarzwaldhochstraße",
+        "Perfekt kombinierbar mit Rodeln oder Winterspaziergang",
+        "Sehr moderne, kindgerechte Indoor-Ausstellung"
+      ],
+      "tips_and_watchouts": [
+        "Winterausrüstung und ggf. Bob/Schlitten einpacken",
+        "Am Neujahrstag (01.01.) verkürzte Öffnungszeiten vorab online checken"
+      ],
+      "tags": [
+        "Nordschwarzwald",
+        "Natur",
+        "Winter",
+        "Schnee",
+        "Neujahr"
+      ],
+      "sources": [
+        {
+          "name": "Nationalparkzentrum Ruhestein",
+          "url": "https://www.nationalpark-schwarzwald.de/de/erleben/veranstaltungskalender"
+        }
+      ],
+      "price_info": "Ausstellung Erwachsene 8 EUR, Kinder 4 EUR, Familienkarte 16 EUR; Naturbereich außen kostenfrei."
+    },
+    {
+      "id": "schloss-ettlingen-kindermuseum-2027-01-02",
+      "title": "Museum im Schloss Ettlingen: Entdeckertour im Barockschloss",
+      "subtitle": "Prunkvolle Säle, spannende Schatzsuchen und Zeitreise für Kinder im Albtal",
+      "short_pin_label": "Schloss Ettlingen",
+      "category": "museum",
+      "weather_type": "indoor",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Ettlingen / Albtal",
+      "city": "Ettlingen",
+      "venue_name": "Museum im Schloss Ettlingen",
+      "address": "Schlossplatz 3, 76275 Ettlingen",
+      "coordinates": {
+        "lat": 48.9409,
+        "lon": 8.4064
+      },
+      "drive_minutes_from_buehl": 32,
+      "distance_km_from_buehl": 40,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · 11:00–18:00 Uhr",
+      "duration_display": "1,5–2 Stunden",
+      "family_score": 9.0,
+      "summary": "Eine entspannte Zeitreise mit kindgerechten Suchspielen durch ein echtes Barockschloss – nur gut 30 Minuten von Bühl entfernt.",
+      "detailed_description": "Im historischen Schloss Ettlingen erleben Kinder die Zeit der Markgrafen und alten Römer ganz ohne verstaubte Museumslangeweile. Mit den kostenlosen Suchbögen und Entdeckerheften für Kinder lösen Familien Rätsel rund um den prachtvollen Asamsaal, entdecken geheime Details in Gemälden und erfahren in der archäologischen Sammlung, wie Kinder früher gelebt und gespielt haben. Direkt vor dem Schloss wartet die gemütliche Ettlinger Altstadt mit Cafés auf einen warmen Kakao.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (ideal mit Suchspiel durch die Schlossräume)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Beeindruckende große Schlosssäle, Ritter- und Römerfunde sowie Bildersuche.",
+        "notes_6_9": "Rätselhefte und geschichtliche Hintergründe wecken echte Entdeckerlust."
+      },
+      "parking_info": "Tiefgarage Schlossplatz / Stadtbahnhof oder Parkhaus Zentrum (ca. 3 Min. Fußweg zum Schlosshof).",
+      "booking_info": "Tickets direkt an der Museumskasse; für spezielle Kinderführungen in den Ferien vorab auf der Website schauen.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 8.4,
+          "reason": "Gute Mischung aus Staunen im Schloss und spielerischen Suchaufgaben."
+        },
+        "experience_value": {
+          "score": 8.5,
+          "reason": "Authentisches Schlossflair kombiniert mit gemütlicher Altstadt."
+        },
+        "weather_suitability": {
+          "score": 9.7,
+          "reason": "Vollständig im beheizten Schlossgebäude."
+        },
+        "relaxation_parents": {
+          "score": 9.0,
+          "reason": "Ruhiger, kultivierter Ausflug ohne laute Hallen und großen Trubel."
+        },
+        "travel_parking": {
+          "score": 9.1,
+          "reason": "Schnelle Fahrt über die A5 bis Ausfahrt Ettlingen, Parkhaus direkt am Schloss."
+        },
+        "infrastructure_food": {
+          "score": 9.1,
+          "reason": "Viele familienfreundliche Cafés, Bäckereien und Restaurants direkt am Schlossplatz."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Vollständig auf Deutsch."
+        }
+      },
+      "pros": [
+        "Nur ca. 32 Minuten Fahrt ab Bühl",
+        "Ruhige Alternative zu überfüllten Indoorspielplätzen",
+        "Wunderschöne Fachwerk-Altstadt für einen Kakao danach"
+      ],
+      "tips_and_watchouts": [
+        "An der Kasse gezielt nach den Kinder-Rallyes bzw. Suchbögen fragen",
+        "Einzelne Sonderausstellungsbereiche auf altersgerechte Eignung prüfen"
+      ],
+      "tags": [
+        "Schloss",
+        "Geschichte",
+        "Rätsel",
+        "Ettlingen",
+        "Indoor"
+      ],
+      "sources": [
+        {
+          "name": "Museum im Schloss Ettlingen",
+          "url": "https://www.ettlingen.de/kunst-kultur/museum"
+        }
+      ],
+      "price_info": "Erwachsene ca. 5 EUR, Kinder und Jugendliche bis 18 Jahre in Begleitung meist frei."
+    },
+    {
+      "id": "infozentrum-kaltenbronn-moor-winter-2027-01-02",
+      "title": "Infozentrum Kaltenbronn: Winterwald, Hochmoor & Wildgehege",
+      "subtitle": "Mitmach-Ausstellung und kinderleichter Bohlenweg durch das Naturschutzgebiet",
+      "short_pin_label": "Kaltenbronn Moor",
+      "category": "nature",
+      "weather_type": "mixed",
+      "country": "DE",
+      "language_badge": null,
+      "region": "Nordschwarzwald",
+      "city": "Gernsbach / Kaltenbronn",
+      "venue_name": "Infozentrum Kaltenbronn",
+      "address": "Kaltenbronn 600, 76593 Gernsbach",
+      "coordinates": {
+        "lat": 48.7072,
+        "lon": 8.4368
+      },
+      "drive_minutes_from_buehl": 38,
+      "distance_km_from_buehl": 33,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · 10:00–17:00 Uhr",
+      "duration_display": "2,5–3,5 Stunden",
+      "family_score": 9.0,
+      "summary": "Eintauchen in die geheimnisvolle Welt von Auerhuhn und Hochmoor – erst warm und spielerisch drinnen, dann kurz hinaus zum Wildgehege.",
+      "detailed_description": "Auf knapp 860 Metern Höhe gelegen bietet das Infozentrum Kaltenbronn eine liebevoll gestaltete Mitmach-Ausstellung über den Lebensraum Hochmoor und den Nordschwarzwald. Kinder können durch einen Baumstamm kriechen, Tierspuren zuordnen und echte Waldtiere entdecken. Nur wenige Schritte vom Haus entfernt lädt das Wildgehege mit Rot- und Damwild zum Beobachten ein; bei guter Witterung geht es über die Holzbohlenwege ein Stück ins verschneite Wildseemoor.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (perfekt für kleine Naturforscher)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Wildtiere im Gehege beobachten und durch die interaktiven Waldhöhlen im Zentrum krabbeln.",
+        "notes_6_9": "Spannende Moor-Rätsel, Tierspuren-Quiz und kleine Entdeckertour auf den Bohlenwegen."
+      },
+      "parking_info": "Großer Wanderparkplatz direkt beim Infozentrum Kaltenbronn (im Winter geräumt).",
+      "booking_info": "Kein Ticket vorab nötig für Ausstellung & Außenbereich; Sonderführungen ggf. über Website buchbar.",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 9.1,
+          "reason": "Sehr kindgerechte Ausstellung plus Tiere ganz nah."
+        },
+        "experience_value": {
+          "score": 9.0,
+          "reason": "Verwunschene Moorlandschaft im Winter hat einen ganz besonderen Zauber."
+        },
+        "weather_suitability": {
+          "score": 8.6,
+          "reason": "Aufwärmen im Infozentrum jederzeit möglich, draußen braucht es warme Kleidung."
+        },
+        "relaxation_parents": {
+          "score": 9.2,
+          "reason": "Viel Ruhe, klare Bergluft und urige Einkehrmöglichkeit nebenan."
+        },
+        "travel_parking": {
+          "score": 8.5,
+          "reason": "Ca. 38 Minuten Fahrt durch das Murgtal hinauf; im Winter auf Schneeketten-/Winterreifenpflicht achten."
+        },
+        "infrastructure_food": {
+          "score": 8.8,
+          "reason": "Direkt nebenan urige Einkehrmöglichkeiten (z. B. Hotel/Gasthaus Sarbacher oder Grünhütte-Tour für Wanderer)."
+        },
+        "language_accessibility": {
+          "score": 9.8,
+          "reason": "Alles auf Deutsch, leicht verständlich."
+        }
+      },
+      "pros": [
+        "Wildgehege nur wenige Minuten zu Fuß vom Parkplatz",
+        "Kostenloser oder sehr günstiger Ausflug",
+        "Bei Schnee oft traumhafte Winterlandschaft und Rodelmöglichkeiten"
+      ],
+      "tips_and_watchouts": [
+        "Rutschfeste Winterstiefel für die Holzbohlenwege mitnehmen",
+        "Schneelage und eventuelle Loipen-Sperrungen vorab auf der Website prüfen"
+      ],
+      "tags": [
+        "Hochmoor",
+        "Wildtiere",
+        "Schwarzwald",
+        "Natur",
+        "Winter"
+      ],
+      "sources": [
+        {
+          "name": "Infozentrum Kaltenbronn",
+          "url": "https://www.infozentrum-kaltenbronn.de/"
+        }
+      ],
+      "price_info": "Ausstellung Erwachsene ca. 4 EUR, Kinder ca. 2 EUR, Familienkarte ca. 9 EUR; Außenbereich frei."
+    },
+    {
+      "id": "musee-tomi-ungerer-strasbourg-2027-01-02",
+      "title": "Musée Tomi Ungerer Straßburg: Bilderbuch- & Zeichenwelt",
+      "subtitle": "Die drei Räuber, Riesenspaß mit Illustrationen und Kinderecke im Elsass",
+      "short_pin_label": "Musée Tomi Ungerer",
+      "category": "creative",
+      "weather_type": "indoor",
+      "country": "FR",
+      "language_badge": "Zweisprachig DE / FR",
+      "region": "Elsass / Straßburg",
+      "city": "Strasbourg",
+      "venue_name": "Musée Tomi Ungerer – Centre international de l'illustration",
+      "address": "Villa Greiner, 2 Avenue de la Marseillaise, 67000 Strasbourg, Frankreich",
+      "coordinates": {
+        "lat": 48.5852,
+        "lon": 7.7556
+      },
+      "drive_minutes_from_buehl": 46,
+      "distance_km_from_buehl": 47,
+      "days": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "date_display": "Sa, 02.01. & So, 03.01.2027 · 10:00–18:00 Uhr",
+      "duration_display": "1,5–2 Stunden",
+      "family_score": 8.8,
+      "summary": "Entdeckt die Originale berühmter Kinderbücher wie Die drei Räuber oder Der Mondmann in einer prächtigen Straßburger Stadtvilla.",
+      "detailed_description": "Der elsässische Zeichner Tomi Ungerer schuf unvergessene Kinderbuchklassiker, die Eltern wie Kinder sofort wiedererkennen. Im Erdgeschoss der charmanten Villa Greiner tauchen Familien in seine bunten, manchmal herrlich frechen Bilderbuchwelten ein. In gemütlichen Leseecken liegen seine Bücher auf Deutsch und Französisch bereit, zudem gibt es kindgerechte Spiel- und Zeichenstationen sowie ein Suchspiel für junge Museumsbesucher.",
+      "age_suitability": {
+        "min": 4,
+        "max": 9,
+        "label": "4–9 Jahre (ideal im Erdgeschoss für Kinderbücher)",
+        "ideal_for_4_5": true,
+        "ideal_for_6_9": true,
+        "notes_4_5": "Bekannte Figuren wie die drei Räuber wiederentdecken und gemeinsam in der Kuschelecke Bilderbücher anschauen.",
+        "notes_6_9": "Details in den witzigen Zeichnungen aufspüren und selbst am Zeichentisch kreativ werden."
+      },
+      "parking_info": "Parkhaus Opéra-Broglie oder Parking Place Kléber/Austerlitz in Innenstadtnähe, oder Park+Ride Elsau/Kehl mit Tram.",
+      "booking_info": "Tickets direkt vor Ort an der Museumskasse (Hinweis: jeden 1. Sonntag im Monat in Straßburger Museen oft freier Eintritt!).",
+      "criteria_ratings": {
+        "age_fit": {
+          "score": 8.6,
+          "reason": "Erdgeschoss komplett auf Kinderbücher ausgelegt; obere Stockwerke mit politischer Satire eher für Erwachsene."
+        },
+        "experience_value": {
+          "score": 8.7,
+          "reason": "Nostalgie für Eltern und echte Bilderbuchmagie für Kinder."
+        },
+        "weather_suitability": {
+          "score": 9.8,
+          "reason": "Perfektes Indoor-Kulturziel mitten in Straßburg."
+        },
+        "relaxation_parents": {
+          "score": 8.8,
+          "reason": "Sehr entspannte, ruhige Atmosphäre ohne Reizüberflutung."
+        },
+        "travel_parking": {
+          "score": 8.1,
+          "reason": "Ca. 46 Min. Anfahrt ab Bühl; Innenstadt-Parkhäuser oder Tram ab Kehl empfohlen."
+        },
+        "infrastructure_food": {
+          "score": 9.0,
+          "reason": "Mitten in Straßburg mit unzähligen Bäckereien, Flammkuchen-Lokalen und Crêperien fußläufig."
+        },
+        "language_accessibility": {
+          "score": 9.0,
+          "reason": "Texte und Bücher vor Ort auf Deutsch und Französisch."
+        }
+      },
+      "pros": [
+        "Am ersten Sonntag im Monat (03.01.2027) in Straßburgs städtischen Museen häufig kostenloser Eintritt",
+        "Perfekt kombinierbar mit Bummel durch die Straßburger Altstadt oder Crêpes essen",
+        "Bekannte Kinderbuchhelden zum Anfassen nah"
+      ],
+      "tips_and_watchouts": [
+        "Mit kleinen Kindern auf das Erdgeschoss und das erste OG (Illustrationen) konzentrieren; Untergeschoss mit Satire/Erotik für Erwachsene auslassen",
+        "Für das Auto vorab die französische Umweltplakette Crit'Air für die Umweltzone Straßburg prüfen oder Tram ab Kehl nehmen"
+      ],
+      "tags": [
+        "Kinderbuch",
+        "Elsass",
+        "Straßburg",
+        "Kreativ",
+        "Museum"
+      ],
+      "sources": [
+        {
+          "name": "Musées de la Ville de Strasbourg – Tomi Ungerer",
+          "url": "https://www.musees.strasbourg.eu/musee-tomi-ungerer"
+        },
+        {
+          "name": "JDS.fr Agenda Enfants Alsace",
+          "url": "https://www.jds.fr/strasbourg/agenda/manifestations-pour-enfants/"
+        }
+      ],
+      "price_info": "Erwachsene ca. 7,50 EUR, Kinder und Jugendliche unter 18 Jahren frei; am 1. Sonntag im Monat meist für alle frei."
+    }
+  ]
 }
